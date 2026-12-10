@@ -1,0 +1,2575 @@
+{
+ "schema": 3,
+ "papers": [
+  {
+   "id": "legal:p-08",
+   "title": "حقوق مالکیت فکری در عصر هوش مصنوعی: چالش‌های انحصار و نوآوری",
+   "year": 2026,
+   "date": "2026-01-10",
+   "authors": [
+    "نویسنده نمونه"
+   ],
+   "ids": {},
+   "sources": [
+    "داده نمونهٔ کاتالوگ — با آثار واقعی جایگزین شود"
+   ],
+   "links": {
+    "paper": "https://example.org/legal/-08"
+   },
+   "review": "فهرست‌شدن اولیه؛ بررسی حقوقی و ادیتوریال انجام نشده است.",
+   "claims": [
+    {
+     "bound": "حقوق مالکیت فکری در عصر هوش مصنوعی",
+     "statement": "مهمهٔ اصلی پژوهش: تبیین چارچوب نظری و تحلیلی مسئله حقوقی مورد مطالعه.",
+     "model": "روش تحلیلی؛ تحلیل مواد قانونی و رویه قضایی",
+     "source": "https://example.org/legal/-08",
+     "status": "نمونهٔ داده — بررسی نشده"
+    }
+   ],
+   "venue": "فصلنامه مطالعات حقوقی",
+   "deps": [],
+   "abstract": "",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 0,
+   "topics": [
+    "قراردادها"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "legal:p-02",
+   "title": "نظریه مسئولیت مدنی مبتنی بر تقصیر: بازنگری انتقادی قواعد جبران خسارت",
+   "year": 2025,
+   "date": "2025-01-08",
+   "authors": [
+    "نویسنده نمونه"
+   ],
+   "ids": {},
+   "sources": [
+    "داده نمونهٔ کاتالوگ — با آثار واقعی جایگزین شود"
+   ],
+   "links": {
+    "paper": "https://example.org/legal/-02"
+   },
+   "review": "فهرست‌شدن اولیه؛ بررسی حقوقی و ادیتوریال انجام نشده است.",
+   "claims": [
+    {
+     "bound": "نظریه مسئولیت مدنی مبتنی بر تقصیر",
+     "statement": "مهمهٔ اصلی پژوهش: تبیین چارچوب نظری و تحلیلی مسئله حقوقی مورد مطالعه.",
+     "model": "روش تحلیلی؛ تحلیل مواد قانونی و رویه قضایی",
+     "source": "https://example.org/legal/-02",
+     "status": "نمونهٔ داده — بررسی نشده"
+    }
+   ],
+   "venue": "فصلنامه مطالعات حقوقی",
+   "deps": [],
+   "abstract": "",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 0,
+   "topics": [
+    "قراردادها"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "legal:p-01",
+   "title": "تحلیل حقوقی مفاهیم عدالت توزیعی در نظام قراردادهای مدنی",
+   "year": 2024,
+   "date": "2024-03-12",
+   "authors": [
+    "نویسنده نمونه"
+   ],
+   "ids": {},
+   "sources": [
+    "داده نمونهٔ کاتالوگ — با آثار واقعی جایگزین شود"
+   ],
+   "links": {
+    "paper": "https://example.org/legal/-01"
+   },
+   "review": "فهرست‌شدن اولیه؛ بررسی حقوقی و ادیتوریال انجام نشده است.",
+   "claims": [
+    {
+     "bound": "تحلیل حقوقی مفاهیم عدالت توزیعی در نظام قراردادهای مدنی",
+     "statement": "مهمهٔ اصلی پژوهش: تبیین چارچوب نظری و تحلیلی مسئله حقوقی مورد مطالعه.",
+     "model": "روش تحلیلی؛ تحلیل مواد قانونی و رویه قضایی",
+     "source": "https://example.org/legal/-01",
+     "status": "نمونهٔ داده — بررسی نشده"
+    }
+   ],
+   "venue": "فصلنامه مطالعات حقوقی",
+   "deps": [
+    {
+     "target": "legal:p-02",
+     "kind": "Conceptual background",
+     "label": "پیشینهٔ نظری مسئولیت مدنی",
+     "evidence": "مقدمه و فصل دوم؛ آثار پیشین در باب قواعد مسئولیت.",
+     "url": ""
+    }
+   ],
+   "abstract": "",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 0,
+   "topics": [
+    "حقوق اساسی"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/he/9780198869917.001.0001",
+   "title": "Intellectual Property Law",
+   "year": 2022,
+   "date": "2022-10-01",
+   "authors": [
+    "Lionel Bently",
+    "Brad Sherman",
+    "Dev Gangjee",
+    "Phillip Johnson"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W4307000258"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W4307000258"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Intellectual Property Law provides a detailed analysis of intellectual property law with reference to a wide range of academic opinion, giving a broad context for exploring the key principles of the subject. The book covers a number of areas of intellectual property law including copyright, patents, the legal regulation of designs, trade marks and passing off, confidential information, misuse of private information, and litigation and remedies. In this sixth edition, the introduction has been updated to take account of the United Kingdom leaving the European Union. Important developments cover",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W4307000258",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "",
+   "deps": [],
+   "abstract": "Intellectual Property Law provides a detailed analysis of intellectual property law with reference to a wide range of academic opinion, giving a broad context for exploring the key principles of the subject. The book covers a number of areas of intellectual property law including copyright, patents, the legal regulation of designs, trade marks and passing off, confidential information, misuse of private information, and litigation and remedies. In this sixth edition, the introduction has been updated to take account of the United Kingdom leaving the European Union. Important developments cover",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 107,
+   "topics": [
+    "Intellectual property",
+    "Appeal"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1007/978-94-6265-507-2_12",
+   "title": "Commercial Arbitration",
+   "year": 2022,
+   "date": "2022-06-02",
+   "authors": [
+    "Kirsten Odynski",
+    "Héloïse Broc"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W4285287245"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W4285287245"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Commercial arbitration is considered a confidential means of resolving contractual disputes of a commercial nature between private parties. Yet, environmental issues have and will continue to be raised before commercial tribunals. For example, the rapid development of environmental legislation, in particular in respect of climate changeClimate change, will impact the nature of the claims and defences brought forward by States and companies operating in the construction, engineering, and energy sectors, all of whom are existing users of commercial arbitration. This chapter explores whether comm",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W4285287245",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "T.M.C. Asser Press eBooks",
+   "deps": [],
+   "abstract": "Commercial arbitration is considered a confidential means of resolving contractual disputes of a commercial nature between private parties. Yet, environmental issues have and will continue to be raised before commercial tribunals. For example, the rapid development of environmental legislation, in particular in respect of climate changeClimate change, will impact the nature of the claims and defences brought forward by States and companies operating in the construction, engineering, and energy sectors, all of whom are existing users of commercial arbitration. This chapter explores whether comm",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 1,
+   "topics": [
+    "Arbitration",
+    "Dispute resolution"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/oso/9780197513248.003.0046",
+   "title": "Commercial Arbitration",
+   "year": 2021,
+   "date": "2021-06-16",
+   "authors": [
+    "Soia Mentschikoff"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W4242383696"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W4242383696"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "This article assesses the structure and the process of commercial arbitration, which are determined by the different institutional contexts in which it arises. The simplest institutional context or setting is when two persons in a contract delineating a business relationship agree to settle any disputes that may arise under the contract by resort to arbitration before named arbitrators or persons to be named at the time of the dispute. A second type of arbitration arises within the context of a particular trade association or exchange. The third setting for commercial arbitration is found in a",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W4242383696",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Oxford University Press eBooks",
+   "deps": [],
+   "abstract": "This article assesses the structure and the process of commercial arbitration, which are determined by the different institutional contexts in which it arises. The simplest institutional context or setting is when two persons in a contract delineating a business relationship agree to settle any disputes that may arise under the contract by resort to arbitration before named arbitrators or persons to be named at the time of the dispute. A second type of arbitration arises within the context of a particular trade association or exchange. The third setting for commercial arbitration is found in a",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 0,
+   "topics": [
+    "Arbitration",
+    "Compulsory arbitration"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/he/9780198831280.001.0001",
+   "title": "European Intellectual Property Law",
+   "year": 2019,
+   "date": "2019-08-08",
+   "authors": [
+    "Justine Pila",
+    "Paul Torremans"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2464352918"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2464352918"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "European Intellectual Property Law offers a full account of the nature, context, and effect of European IP law. The amount and reach of European law- and decision-making in the field of intellectual property has grown exponentially since the 1960s, making it increasingly difficult to treat European IP regimes as mere adjuncts to domestic and international regimes. European Intellectual Property Law responds to this reality by presenting a clear and detailed account of each of the main European IP systems, including the areas of substantive IP law on which they are based. The result is a full a",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2464352918",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Oxford University Press eBooks",
+   "deps": [],
+   "abstract": "European Intellectual Property Law offers a full account of the nature, context, and effect of European IP law. The amount and reach of European law- and decision-making in the field of intellectual property has grown exponentially since the 1960s, making it increasingly difficult to treat European IP regimes as mere adjuncts to domestic and international regimes. European Intellectual Property Law responds to this reality by presenting a clear and detailed account of each of the main European IP systems, including the areas of substantive IP law on which they are based. The result is a full a",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 134,
+   "topics": [
+    "Intellectual property",
+    "Law"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.2139/ssrn.3317623",
+   "title": "Intellectual Property Law and the Right to Repair",
+   "year": 2019,
+   "date": "2019-01-01",
+   "authors": [
+    "Leah Chan Grinvald",
+    "Ofer Tur-Sinai"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W3123538965"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W3123538965"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Abstract not available",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W3123538965",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "SSRN Electronic Journal",
+   "deps": [],
+   "abstract": "",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 81,
+   "topics": [
+    "Intellectual property",
+    "Legislation"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.2139/ssrn.3339372",
+   "title": "Privacy Law's False Promise",
+   "year": 2019,
+   "date": "2019-01-01",
+   "authors": [
+    "Ari Ezra Waldman"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W3126147148"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W3126147148"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Abstract not available",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W3126147148",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "SSRN Electronic Journal",
+   "deps": [],
+   "abstract": "",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 54,
+   "topics": [
+    "Privacy law",
+    "Information privacy"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/oso/9780199731404.001.0001",
+   "title": "Foundational Principles of Contract Law",
+   "year": 2018,
+   "date": "2018-10-17",
+   "authors": [
+    "Melvin A. Eisenberg"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2897039720"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2897039720"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Foundational Principles of Contract Law is similar to a hornbook—that is, a one-volume treatise on a given legal subject that is intended primarily for law-school students—in length, but differs from a hornbook in two critical respect. First, hornbooks are primarily devoted to setting out the principles and rules of a given legal subject, with some attention to the rationale of those principles and rules, only occasional attention to critiquing those principles and rules, and little or no attention to considering whether those principles and rules should be modified or replaced. In contrast, w",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2897039720",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Oxford University Press eBooks",
+   "deps": [],
+   "abstract": "Foundational Principles of Contract Law is similar to a hornbook—that is, a one-volume treatise on a given legal subject that is intended primarily for law-school students—in length, but differs from a hornbook in two critical respect. First, hornbooks are primarily devoted to setting out the principles and rules of a given legal subject, with some attention to the rationale of those principles and rules, only occasional attention to critiquing those principles and rules, and little or no attention to considering whether those principles and rules should be modified or replaced. In contrast, w",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 106,
+   "topics": [
+    "Premise",
+    "Subject (documents)"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/he/9780198806356.001.0001",
+   "title": "Contract Law",
+   "year": 2018,
+   "date": "2018-08-31",
+   "authors": [
+    "Mindy Chen-Wishart"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W4254748724"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W4254748724"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Contract Law offers a new approach, utilising diagrams to complement the text. The book explains the intricacies of contract law and the questions that arise during the life of a contract. Part I of the book explains what contract law is and defines its scope. Part II of the book looks at contract formation: the finding of agreement and meeting the criteria of enforceability. Part III focuses on the position of third parties. Part IV considers the vitiating factors of misrepresentation and non-disclosure, mistake, frustration, duress, undue influence, and unconscionability. Part V analyses the",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W4254748724",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Oxford University Press eBooks",
+   "deps": [],
+   "abstract": "Contract Law offers a new approach, utilising diagrams to complement the text. The book explains the intricacies of contract law and the questions that arise during the life of a contract. Part I of the book explains what contract law is and defines its scope. Part II of the book looks at contract formation: the finding of agreement and meeting the criteria of enforceability. Part III focuses on the position of third parties. Part IV considers the vitiating factors of misrepresentation and non-disclosure, mistake, frustration, duress, undue influence, and unconscionability. Part V analyses the",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 46,
+   "topics": [
+    "Unconscionability",
+    "Misrepresentation"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/he/9780198949695.001.0001",
+   "title": "Intellectual Property Law",
+   "year": 2018,
+   "date": "2018-08-31",
+   "authors": [
+    "Lionel Bently",
+    "Brad Sherman",
+    "Dev Gangjee",
+    "Phillip Johnson"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W4289581487"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W4289581487"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Intellectual Property Law provides a detailed analysis of intellectual property law with reference to a wide range of academic opinion, giving a broad context for exploring the key principles of the subject. The book covers a number of areas of intellectual property law including copyright, patents, the legal regulation of designs, trade marks and passing off, confidential information, misuse of private information and litigation and remedies. In this seventh edition, the introduction has been updated to take account of the Retained EU Law Act 2023. Important developments covered include Supre",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W4289581487",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Oxford University Press eBooks",
+   "deps": [],
+   "abstract": "Intellectual Property Law provides a detailed analysis of intellectual property law with reference to a wide range of academic opinion, giving a broad context for exploring the key principles of the subject. The book covers a number of areas of intellectual property law including copyright, patents, the legal regulation of designs, trade marks and passing off, confidential information, misuse of private information and litigation and remedies. In this seventh edition, the introduction has been updated to take account of the Retained EU Law Act 2023. Important developments covered include Supre",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 131,
+   "topics": [
+    "Intellectual property",
+    "Confidentiality"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/he/9780198788928.001.0001",
+   "title": "Legal Ethics",
+   "year": 2017,
+   "date": "2017-08-31",
+   "authors": [
+    "Jonathan Herring"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W4233493616"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W4233493616"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Legal Ethics provides an overview of this topic, highlighting that the issues surrounding professional conduct are not always black and white and raising interesting questions about how lawyers act and what their role entails. Key topics, such as confidentiality, negligence, and fees are covered, with references throughout to the professional codes of conduct. The work asks: who would or should defend a potential murderer in court? Can a lawyer represent two parties on the same case? Is ‘no win-no fee’ an ethical system? What are Chinese walls and do they work? Features throughout the title to",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W4233493616",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Oxford University Press eBooks",
+   "deps": [],
+   "abstract": "Legal Ethics provides an overview of this topic, highlighting that the issues surrounding professional conduct are not always black and white and raising interesting questions about how lawyers act and what their role entails. Key topics, such as confidentiality, negligence, and fees are covered, with references throughout to the professional codes of conduct. The work asks: who would or should defend a potential murderer in court? Can a lawyer represent two parties on the same case? Is ‘no win-no fee’ an ethical system? What are Chinese walls and do they work? Features throughout the title to",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 9,
+   "topics": [
+    "Viewpoints",
+    "Inclusion (mineral)"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1080/13600834.2017.1301036",
+   "title": "Contract law 2.0: ‘Smart’ contracts as the beginning of the end of classic contract law",
+   "year": 2017,
+   "date": "2017-04-07",
+   "authors": [
+    "Alexander Savelyev"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2572396395"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2572396395"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "The paper analyzes legal issues associated with the application of existing contract law provisions to so-called Smart contracts, defined in the paper as ‘agreements existing in the form of software code implemented on the Blockchain platform, which ensures the autonomy and self-executive nature of Smart contract terms based on a predetermined set of factors’. The paper consists of several sections. In the second section, the paper outlines the peculiarities of Blockchain technology, as currently implemented in Bitcoin cryptocurrency, which forms the core of Smart contracts. In the third secti",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2572396395",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Information & Communications Technology Law",
+   "deps": [],
+   "abstract": "The paper analyzes legal issues associated with the application of existing contract law provisions to so-called Smart contracts, defined in the paper as ‘agreements existing in the form of software code implemented on the Blockchain platform, which ensures the autonomy and self-executive nature of Smart contract terms based on a predetermined set of factors’. The paper consists of several sections. In the second section, the paper outlines the peculiarities of Blockchain technology, as currently implemented in Bitcoin cryptocurrency, which forms the core of Smart contracts. In the third secti",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 500,
+   "topics": [
+    "Smart contract",
+    "Cryptocurrency"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:754c27101f74",
+   "title": "The New Labor Law",
+   "year": 2016,
+   "date": "2016-10-01",
+   "authors": [
+    "Kate Andrias"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2535880110"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2535880110"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Labor law is failing. Disfigured by courts, attacked by employers, and rendered inapt by a global and fissured economy, many of labor law's most ardent proponents have abandoned it altogether. And for good reason: the law that governs collective organization and bargaining among workers has little to offer those it purports to protect. Several scholars have suggested ways to breathe new life into the old regime, yet their proposals do not solve the basic problem. Labor law developed for the New Deal does not provide solutions to today's inequities. But all hope is not lost. From the remnants o",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2535880110",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "The Yale Law Journal",
+   "deps": [],
+   "abstract": "Labor law is failing. Disfigured by courts, attacked by employers, and rendered inapt by a global and fissured economy, many of labor law's most ardent proponents have abandoned it altogether. And for good reason: the law that governs collective organization and bargaining among workers has little to offer those it purports to protect. Several scholars have suggested ways to breathe new life into the old regime, yet their proposals do not solve the basic problem. Labor law developed for the New Deal does not provide solutions to today's inequities. But all hope is not lost. From the remnants o",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 125,
+   "topics": [
+    "Labour law",
+    "Law"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1007/978-3-319-09483-0_266",
+   "title": "Legal Ethics",
+   "year": 2016,
+   "date": "2016-07-16",
+   "authors": [
+    "Cheryl M. L. Brown"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W4247014093"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W4247014093"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Abstract not available",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W4247014093",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Springer eBooks",
+   "deps": [],
+   "abstract": "",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 0,
+   "topics": [
+    "Sanctions",
+    "Statute"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.18574/nyu/9780814724804.001.0001",
+   "title": "The Psychology of Tort Law",
+   "year": 2016,
+   "date": "2016-06-07",
+   "authors": [
+    "Jennifer K. Robbennolt",
+    "Valerie P. Hans"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2403771291"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2403771291"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "This chapter explores the interaction of tort law and psychology. The law of torts governs the circumstances under which one person or entity is to be held civilly liable for having caused harm to another. Tort law is thought to create incentives for appropriate behavior, to deter unacceptable behavior, and to accomplish corrective justice by remedying past wrongs. In seeking to accomplish these objectives, the law of torts is primarily concerned with determining whether an actor has acted intentionally or negligently in harming another, whether the act at issue caused the injury, whether ther",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2403771291",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "New York University Press eBooks",
+   "deps": [],
+   "abstract": "This chapter explores the interaction of tort law and psychology. The law of torts governs the circumstances under which one person or entity is to be held civilly liable for having caused harm to another. Tort law is thought to create incentives for appropriate behavior, to deter unacceptable behavior, and to accomplish corrective justice by remedying past wrongs. In seeking to accomplish these objectives, the law of torts is primarily concerned with determining whether an actor has acted intentionally or negligently in harming another, whether the act at issue caused the injury, whether ther",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 63,
+   "topics": [
+    "Tort",
+    "Punitive damages"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.4324/9781315589688-10",
+   "title": "Intellectual Property Law",
+   "year": 2016,
+   "date": "2016-05-06",
+   "authors": [],
+   "ids": {
+    "openalex": "https://openalex.org/W3150203343"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W3150203343"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Intellectual Property Law provides a detailed analysis of intellectual property law with reference to a wide range of academic opinion, giving a broad context for exploring the key principles of the subject. In this fifth edition, the introduction has been updated to take account of Brexit. Important developments covered include the introduction of a doctrine of equivalents into UK patent law, the reforms of EU trade mark law (particularly with respect to ‘representation’ of marks, and the ‘functionality exclusions’), and the development of the concept of ‘communication to the public’ by the C",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W3150203343",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Routledge eBooks",
+   "deps": [],
+   "abstract": "Intellectual Property Law provides a detailed analysis of intellectual property law with reference to a wide range of academic opinion, giving a broad context for exploring the key principles of the subject. In this fifth edition, the introduction has been updated to take account of Brexit. Important developments covered include the introduction of a doctrine of equivalents into UK patent law, the reforms of EU trade mark law (particularly with respect to ‘representation’ of marks, and the ‘functionality exclusions’), and the development of the concept of ‘communication to the public’ by the C",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 58,
+   "topics": [
+    "Intellectual property",
+    "Law"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1017/cbo9781316402467",
+   "title": "Comparative Defamation and Privacy Law",
+   "year": 2016,
+   "date": "2016-03-31",
+   "authors": [
+    "Kenyon, Andrew T."
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2492283090"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2492283090"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Defamation and privacy are now two central issues in media law. While defamation law has long posed concerns for media publications, the emergence of privacy as a legal challenge has been relatively recent in many common law jurisdictions outside the US. A number of jurisdictions have seen recent defamation and privacy law reforms, which have often drawn on, or reacted against, developments elsewhere. This timely book examines topical issues in defamation and privacy law focused on media, journalism and contemporary communication. Aimed at a wide legal audience, it brings together leading and ",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2492283090",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Cambridge University Press eBooks",
+   "deps": [],
+   "abstract": "Defamation and privacy are now two central issues in media law. While defamation law has long posed concerns for media publications, the emergence of privacy as a legal challenge has been relatively recent in many common law jurisdictions outside the US. A number of jurisdictions have seen recent defamation and privacy law reforms, which have often drawn on, or reacted against, developments elsewhere. This timely book examines topical issues in defamation and privacy law focused on media, journalism and contemporary communication. Aimed at a wide legal audience, it brings together leading and ",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 51,
+   "topics": [
+    "Political science",
+    "Harm"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.2139/ssrn.2885241",
+   "title": "Contract Law 2.0: Smartt Contracts As the Beginning of the End of Classic Contract Law",
+   "year": 2016,
+   "date": "2016-01-01",
+   "authors": [
+    "Alexander Savelyev"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2950115043"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2950115043"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Abstract not available",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2950115043",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "SSRN Electronic Journal",
+   "deps": [],
+   "abstract": "",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 136,
+   "topics": [
+    "Severability",
+    "Law"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1017/cbo9781107273689",
+   "title": "Proof of Causation in Tort Law",
+   "year": 2015,
+   "date": "2015-09-05",
+   "authors": [
+    "Sandy Steel"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2284820973"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2284820973"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Causation is a foundational concept in tort law: in claims for compensation, a claimant must demonstrate that the defendant was a cause of the injury suffered in order for compensation to be awarded. Proof of Causation in Tort Law provides a critical, comparative and theoretical analysis of the general proof rules of causation underlying the tort laws of England, Germany and France, as well as the exceptional departures from these rules which each system has made. Exploring the different approaches to uncertainty over causation in tort law, Sandy Steel defends the justifiability of some of the",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2284820973",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Cambridge University Press eBooks",
+   "deps": [],
+   "abstract": "Causation is a foundational concept in tort law: in claims for compensation, a claimant must demonstrate that the defendant was a cause of the injury suffered in order for compensation to be awarded. Proof of Causation in Tort Law provides a critical, comparative and theoretical analysis of the general proof rules of causation underlying the tort laws of England, Germany and France, as well as the exceptional departures from these rules which each system has made. Exploring the different approaches to uncertainty over causation in tort law, Sandy Steel defends the justifiability of some of the",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 112,
+   "topics": [
+    "Causation",
+    "Tort"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.18172/redsye.6113",
+   "title": "Critical Labor Law versus Labor Law",
+   "year": 2015,
+   "date": "2015-07-15",
+   "authors": [
+    "Jesús Martínez Girón",
+    "Alberto Arufe Varela"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2300967013"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2300967013"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "The authors argue their option to put aside the explanation of Labor Law at Law School, to go on to explain a «critical» Labor Law, in Spanish and English. On one side, it is due to the limitations and new requirements deriving from the implementation of «Bologna Plan». On the other side, it is also due to the destroying impact of the current economic-financial crisis on the traditional Labor Law.",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2300967013",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Revista Derecho social y empresa",
+   "deps": [],
+   "abstract": "The authors argue their option to put aside the explanation of Labor Law at Law School, to go on to explain a «critical» Labor Law, in Spanish and English. On one side, it is due to the limitations and new requirements deriving from the implementation of «Bologna Plan». On the other side, it is also due to the destroying impact of the current economic-financial crisis on the traditional Labor Law.",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 0,
+   "topics": [
+    "Labour law",
+    "Law"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.2139/ssrn.2655719",
+   "title": "Taking Trust Seriously in Privacy Law",
+   "year": 2015,
+   "date": "2015-01-01",
+   "authors": [
+    "Neil M. Richards",
+    "Woodrow Hartzog"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W3123121074"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W3123121074"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Abstract not available",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W3123121074",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "SSRN Electronic Journal",
+   "deps": [],
+   "abstract": "",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 134,
+   "topics": [
+    "Internet privacy",
+    "Privacy by Design"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/he/9780198806691.001.0001",
+   "title": "Bromley's Family Law",
+   "year": 2015,
+   "date": "2015-01-01",
+   "authors": [
+    "Nigel Lowe",
+    "Gillian Douglas",
+    "Emma Hitchings",
+    "Rachel Taylor"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W1580705586"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W1580705586"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Bromley's Family Law provides an accurate, detailed account of family law. The text presents a broad treatment of the key issues relating to adult and child law. This new edition has been edited and updated to take account of the latest case law and legislation, while also reflecting new debates and emerging issues in the area. Particular attention is also paid to the increasingly significant international dimension of family law, with a new chapter on this area. This edition has been updated to provide up-to-date coverage on cohabitation, the Marriage (Same Sex Couples) Act 2013 and Children ",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W1580705586",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Oxford University Press eBooks",
+   "deps": [],
+   "abstract": "Bromley's Family Law provides an accurate, detailed account of family law. The text presents a broad treatment of the key issues relating to adult and child law. This new edition has been edited and updated to take account of the latest case law and legislation, while also reflecting new debates and emerging issues in the area. Particular attention is also paid to the increasingly significant international dimension of family law, with a new chapter on this area. This edition has been updated to provide up-to-date coverage on cohabitation, the Marriage (Same Sex Couples) Act 2013 and Children ",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 54,
+   "topics": [
+    "Legal guardian",
+    "Cohabitation"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1007/978-3-319-05544-2_266-1",
+   "title": "Legal Ethics",
+   "year": 2014,
+   "date": "2014-10-02",
+   "authors": [
+    "Cheryl M. L. Brown"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W4242199153"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W4242199153"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Abstract not available",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W4242199153",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Springer eBooks",
+   "deps": [],
+   "abstract": "",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 0,
+   "topics": [
+    "Political science",
+    "Engineering ethics"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/he/9780199645558.001.0001",
+   "title": "Intellectual Property Law",
+   "year": 2014,
+   "date": "2014-09-01",
+   "authors": [
+    "Lionel Bently",
+    "Brad Sherman"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W4299494709"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W4299494709"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Abstract not available",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W4299494709",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Oxford University Press eBooks",
+   "deps": [],
+   "abstract": "",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 293,
+   "topics": [
+    "Intellectual property",
+    "Property (philosophy)"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/acprof:oso/9780199675555.001.0001",
+   "title": "Data Privacy Law: An International Perspective",
+   "year": 2014,
+   "date": "2014-01-23",
+   "authors": [
+    "Lee Andrew Bygrave"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W333555658"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W333555658"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Although over 100 countries have developed data privacy laws, there is a lack of expert guidance on these laws. This text examines the fundamental aims and principles of data privacy law, along with the mechanisms for its enforcement in an international context. The book analyses relevant law from around the globe, paying particular attention to international instruments and using these as a foundation for examining national law. It also places data privacy law within a broader legal and political framework, focusing upon its interrelation with related fields, such as human rights, administrat",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W333555658",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Oxford University Press eBooks",
+   "deps": [],
+   "abstract": "Although over 100 countries have developed data privacy laws, there is a lack of expert guidance on these laws. This text examines the fundamental aims and principles of data privacy law, along with the mechanisms for its enforcement in an international context. The book analyses relevant law from around the globe, paying particular attention to international instruments and using these as a foundation for examining national law. It also places data privacy law within a broader legal and political framework, focusing upon its interrelation with related fields, such as human rights, administrat",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 498,
+   "topics": [
+    "Law",
+    "Political science"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.5040/9781472561596",
+   "title": "Constitutional Review in Europe : A Comparative Analysis",
+   "year": 2014,
+   "date": "2014-01-01",
+   "authors": [
+    "Visser, Maartje de"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W1595790675"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W1595790675"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Constitutions serve to delineate state powers and enshrine basic rights. Such matters are hardly uncontroversial, but perhaps even more controversial are the questions of who (should) uphold(s) the Constitution and how constitutional review is organised. These two questions are the subject of this book by Maartje de Visser, which offers a comprehensive, comparative analysis of how 11 representative European countries answer these questions, as well as a critical appraisal of the EU legal order in light of these national experiences. Where possible, the book endeavours to identify Europes’s com",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W1595790675",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Hart Publishing eBooks",
+   "deps": [],
+   "abstract": "Constitutions serve to delineate state powers and enshrine basic rights. Such matters are hardly uncontroversial, but perhaps even more controversial are the questions of who (should) uphold(s) the Constitution and how constitutional review is organised. These two questions are the subject of this book by Maartje de Visser, which offers a comprehensive, comparative analysis of how 11 representative European countries answer these questions, as well as a critical appraisal of the EU legal order in light of these national experiences. Where possible, the book endeavours to identify Europes’s com",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 134,
+   "topics": [
+    "Constitution",
+    "Political science"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.2139/ssrn.2488486",
+   "title": "Diluted Privacy Law",
+   "year": 2014,
+   "date": "2014-01-01",
+   "authors": [
+    "Gerrit-Jan Zwenne"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2253808730"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2253808730"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Abstract not available",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2253808730",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "SSRN Electronic Journal",
+   "deps": [],
+   "abstract": "",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 14,
+   "topics": [
+    "Law",
+    "Privacy law"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1007/978-3-319-04987-8",
+   "title": "Relational Autonomy and Family Law",
+   "year": 2014,
+   "date": "2014-01-01",
+   "authors": [
+    "Jonathan Herring"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W652544248"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W652544248"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Abstract not available",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W652544248",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "SpringerBriefs in law",
+   "deps": [],
+   "abstract": "",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 109,
+   "topics": [
+    "Autonomy",
+    "Context (archaeology)"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1017/cbo9781139108171",
+   "title": "Contract Law Minimalism: A Formalist Restatement of Commercial Contract Law",
+   "year": 2013,
+   "date": "2013-11-05",
+   "authors": [
+    "Jonathan Morgan"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W4239430904"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W4239430904"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Commercial contract law is in every sense optional given the choice between legal systems and law and arbitration. Its 'doctrines' are in fact virtually all default rules. Contract Law Minimalism advances the thesis that commercial parties prefer a minimalist law that sets out to enforce what they have decided - but does nothing else. The limited capacity of the legal process is the key to this 'minimalist' stance. This book considers evidence that such minimalism is indeed what commercial parties choose to govern their transactions. It critically engages with alternative schools of thought, t",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W4239430904",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Cambridge University Press eBooks",
+   "deps": [],
+   "abstract": "Commercial contract law is in every sense optional given the choice between legal systems and law and arbitration. Its 'doctrines' are in fact virtually all default rules. Contract Law Minimalism advances the thesis that commercial parties prefer a minimalist law that sets out to enforce what they have decided - but does nothing else. The limited capacity of the legal process is the key to this 'minimalist' stance. This book considers evidence that such minimalism is indeed what commercial parties choose to govern their transactions. It critically engages with alternative schools of thought, t",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 141,
+   "topics": [
+    "Minimalism (technical communication)",
+    "Law"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1086/674106",
+   "title": "Labor Laws and Innovation",
+   "year": 2013,
+   "date": "2013-11-01",
+   "authors": [
+    "Viral V. Acharya",
+    "Ramin P. Baghai",
+    "Krishnamurthy V. Subramanian"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W3124337079"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W3124337079"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "When contracts are incomplete, dismissal laws prevent employers from arbitrarily discharging employees and thereby limit employers’ ability to hold up innovating employees after an innovation is successful. Therefore, dismissal laws can enhance employees’ innovative efforts and encourage firms to invest in risky but potentially groundbreaking projects. Other forms of labor laws that do not affect dismissal of employees do not have this bright side. We find support for these predictions in empirical tests that exploit country-level changes in dismissal laws in the United States, the United King",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W3124337079",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "The Journal of Law and Economics",
+   "deps": [],
+   "abstract": "When contracts are incomplete, dismissal laws prevent employers from arbitrarily discharging employees and thereby limit employers’ ability to hold up innovating employees after an innovation is successful. Therefore, dismissal laws can enhance employees’ innovative efforts and encourage firms to invest in risky but potentially groundbreaking projects. Other forms of labor laws that do not affect dismissal of employees do not have this bright side. We find support for these predictions in empirical tests that exploit country-level changes in dismissal laws in the United States, the United King",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 406,
+   "topics": [
+    "Dismissal",
+    "Exploit"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/jleo/ewt008",
+   "title": "Why Do Countries Adopt Constitutional Review?",
+   "year": 2013,
+   "date": "2013-07-23",
+   "authors": [
+    "Tom Ginsburg",
+    "Mila Versteeg"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W3125895997"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W3125895997"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "In recent decades, there has been a wide-ranging global movement towards constitutional review. This development poses important puzzles of political economy: Why would self-interested governments willingly constrain themselves by constitutional means? What explains the global shift toward judicial supremacy? Though different theories have been proposed, none have been systematically tested against each other using quantitative empirical methods. In this article, we utilize a unique new dataset on constitutional review for 204 countries for the period 1781–2011 to test various theories that ex",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W3125895997",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "The Journal of Law Economics and Organization",
+   "deps": [],
+   "abstract": "In recent decades, there has been a wide-ranging global movement towards constitutional review. This development poses important puzzles of political economy: Why would self-interested governments willingly constrain themselves by constitutional means? What explains the global shift toward judicial supremacy? Though different theories have been proposed, none have been systematically tested against each other using quantitative empirical methods. In this article, we utilize a unique new dataset on constitutional review for 204 countries for the period 1781–2011 to test various theories that ex",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 315,
+   "topics": [
+    "Constitutional economics",
+    "Political science"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/acprof:oso/9780199672264.001.0001",
+   "title": "European Tort Law",
+   "year": 2013,
+   "date": "2013-03-21",
+   "authors": [
+    "Cees van Dam"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W4232504452"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W4232504452"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "The coverage in this new edition has been expanded with material on the latest developments in legislation, legal literature, and the case law of the European Court of Human Rights, the European Court of Justice, and the highest courts in France, Germany, and England. The first part of the book begins with chapters on the state of tort law in France, Germany, and England, and the European Union. A concluding chapter for this part provides an overall view of the European field, linking the variety of rules with cultural diversity, examining the consequences for European harmonization, and empha",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W4232504452",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Oxford University Press eBooks",
+   "deps": [],
+   "abstract": "The coverage in this new edition has been expanded with material on the latest developments in legislation, legal literature, and the case law of the European Court of Human Rights, the European Court of Justice, and the highest courts in France, Germany, and England. The first part of the book begins with chapters on the state of tort law in France, Germany, and England, and the European Union. A concluding chapter for this part provides an overall view of the European field, linking the variety of rules with cultural diversity, examining the consequences for European harmonization, and empha",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 271,
+   "topics": [
+    "Tort",
+    "Delict"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1163/9789004232853",
+   "title": "Theologians and Contract Law",
+   "year": 2013,
+   "date": "2013-01-01",
+   "authors": [
+    "Wim Decock"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W4252770125"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W4252770125"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Extremely vast. Extremely difficult. Extremely useful. These unambiguous adjectives prominently appear in the introduction to the Spanish Jesuit Pedro de Oñate’s (1568-1646) four-volume treatise On contracts. They are meant to capture the essential features of contract law. The myriads of contracts concluded every day, Oñate warned his readership, make up an ocean that is deep, mysterious and capricious. Contracts are the inevitable means enabling man to navigate his way either to the salvation or to the destruction of his material goods – and of his soul. Therefore, he considered expert knowl",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W4252770125",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Brill | Nijhoff eBooks",
+   "deps": [],
+   "abstract": "Extremely vast. Extremely difficult. Extremely useful. These unambiguous adjectives prominently appear in the introduction to the Spanish Jesuit Pedro de Oñate’s (1568-1646) four-volume treatise On contracts. They are meant to capture the essential features of contract law. The myriads of contracts concluded every day, Oñate warned his readership, make up an ocean that is deep, mysterious and capricious. Contracts are the inevitable means enabling man to navigate his way either to the salvation or to the destruction of his material goods – and of his soul. Therefore, he considered expert knowl",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 185,
+   "topics": [
+    "Law",
+    "German"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.5040/9781472561411",
+   "title": "Tort Law Defences",
+   "year": 2013,
+   "date": "2013-01-01",
+   "authors": [
+    "James Goudkamp"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W1543261124"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W1543261124"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "The law of torts recognises many defences to liability. While some of these defences have been explored in detail, scant attention has been given to the theoretical foundations of defences generally. In particular, no serious attempt has been made to explain how defences relate to each other or to the torts to which they pertain. The goal of this book is to reduce the size of this substantial gap in our understanding of tort law. The principal way in which it attempts to do so is by developing a taxonomy of defences. The book shows that much can be learned about a given defence from the way in",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W1543261124",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Hart Publishing eBooks",
+   "deps": [],
+   "abstract": "The law of torts recognises many defences to liability. While some of these defences have been explored in detail, scant attention has been given to the theoretical foundations of defences generally. In particular, no serious attempt has been made to explain how defences relate to each other or to the torts to which they pertain. The goal of this book is to reduce the size of this substantial gap in our understanding of tort law. The principal way in which it attempts to do so is by developing a taxonomy of defences. The book shows that much can be learned about a given defence from the way in",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 84,
+   "topics": [
+    "Tort",
+    "Principal (computer security)"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/he/9780199671823.001.0001",
+   "title": "Contemporary Intellectual Property: Law and Policy",
+   "year": 2013,
+   "date": "2013-01-01",
+   "authors": [
+    "Charlotte Waelde",
+    "Graeme Laurie",
+    "Abbe Brown",
+    "Smita Kheria",
+    "Jane Cornwell"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W1520147822"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W1520147822"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Contemporary Intellectual Property: Law and Policy offers a unique perspective on intellectual property law. It goes beyond an up-to-date account of the law and examines the complex policies that inform and guide modern intellectual property law at the domestic (including Scottish), European and international levels, giving the reader a true insight into the discipline and the shape of things to come. The focus is on contemporary challenges to intellectual property law and policy and the reader is encouraged to engage critically both with the text and the subject matter. Carefully developed to",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W1520147822",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Oxford University Press eBooks",
+   "deps": [],
+   "abstract": "Contemporary Intellectual Property: Law and Policy offers a unique perspective on intellectual property law. It goes beyond an up-to-date account of the law and examines the complex policies that inform and guide modern intellectual property law at the domestic (including Scottish), European and international levels, giving the reader a true insight into the discipline and the shape of things to come. The focus is on contemporary challenges to intellectual property law and policy and the reader is encouraged to engage critically both with the text and the subject matter. Carefully developed to",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 70,
+   "topics": [
+    "Intellectual property",
+    "Property (philosophy)"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:92d3358ead0d",
+   "title": "The Class Differential in Privacy Law",
+   "year": 2012,
+   "date": "2012-01-01",
+   "authors": [
+    "Michele E. Gilman"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W1499068611"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W1499068611"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "This article analyzes how privacy law fails the poor. Due to advanced technologies, all Americans are facing corporate and governmental surveillance. However, privacy law is focused on middle-class concerns about limiting the disclosure of personal data so that it is not misused. By contrast, along the welfare-to-work continuum, poor people face privacy intrusions at the time that the state or their employers gather data. This data collection tends to be stigmatizing and humiliating, and it thus not only compounds the harmful effects of living in poverty, but also dampens democratic participat",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W1499068611",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "University of Baltimore Law Forum",
+   "deps": [],
+   "abstract": "This article analyzes how privacy law fails the poor. Due to advanced technologies, all Americans are facing corporate and governmental surveillance. However, privacy law is focused on middle-class concerns about limiting the disclosure of personal data so that it is not misused. By contrast, along the welfare-to-work continuum, poor people face privacy intrusions at the time that the state or their employers gather data. This data collection tends to be stigmatizing and humiliating, and it thus not only compounds the harmful effects of living in poverty, but also dampens democratic participat",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 43,
+   "topics": [
+    "Dignity",
+    "Statutory law"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1017/cbo9780511973567",
+   "title": "Contract Law",
+   "year": 2011,
+   "date": "2011-05-26",
+   "authors": [
+    "Neil Andrews"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W4295093030"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W4295093030"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "This textbook takes a fresh approach to contract law; as a first edition it reflects the subject in the 21st century more accurately than other texts. Comprehensive and scholarly, it maps the curriculum perfectly but detailed references and further reading sections encourage students to explore the subject further. Understanding is paramount and chapter introductions clearly guide students through the material. The textbook takes an innovative approach to case law: breaking down and discussing individual elements of a case and selecting short key extracts it gives students the tools to read ca",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W4295093030",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Cambridge University Press eBooks",
+   "deps": [],
+   "abstract": "This textbook takes a fresh approach to contract law; as a first edition it reflects the subject in the 21st century more accurately than other texts. Comprehensive and scholarly, it maps the curriculum perfectly but detailed references and further reading sections encourage students to explore the subject further. Understanding is paramount and chapter introductions clearly guide students through the material. The textbook takes an innovative approach to case law: breaking down and discussing individual elements of a case and selecting short key extracts it gives students the tools to read ca",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 65,
+   "topics": [
+    "Subject (documents)",
+    "Reading (process)"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/acprof:oso/9780198067900.001.0001",
+   "title": "Family Law Volume 1: Family Laws and Constitutional Claims",
+   "year": 2011,
+   "date": "2011-04-07",
+   "authors": [
+    "Flavia Agnes"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W4251661917"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W4251661917"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "This book is a detailed study on family law in India. It attempts to combine women’s rights into legal theory, and uses case laws extensively. The book is composed of three chapters, starting with a discussion on the concepts of justice, law, and gender. The next chapter examines various personal laws — Parsi, Jewish, Hindu, Islamic, and Christian — related to marriage, property rights, succession, and divorce. Each of these laws is examined for the colonial and post-colonial periods. The final chapter focuses on the different constitutional provisions important to personal laws and in the rol",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W4251661917",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Oxford University Press eBooks",
+   "deps": [],
+   "abstract": "This book is a detailed study on family law in India. It attempts to combine women’s rights into legal theory, and uses case laws extensively. The book is composed of three chapters, starting with a discussion on the concepts of justice, law, and gender. The next chapter examines various personal laws — Parsi, Jewish, Hindu, Islamic, and Christian — related to marriage, property rights, succession, and divorce. Each of these laws is examined for the colonial and post-colonial periods. The final chapter focuses on the different constitutional provisions important to personal laws and in the rol",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 49,
+   "topics": [
+    "Law",
+    "Statutory law"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1017/cbo9780511921063",
+   "title": "Family Law and the Indissolubility of Parenthood",
+   "year": 2011,
+   "date": "2011-02-21",
+   "authors": [
+    "Patrick Parkinson"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W66817400"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W66817400"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "There are few areas of public policy in the Western world where there is as much turbulence as in family law. Often the disputes are seen in terms of an endless war between the genders. Reviewing developments over the last 30 years in North America, Europe and Australasia, Patrick Parkinson argues that, rather than just being about gender, the conflicts in family law derive from the breakdown of the model on which divorce reform was predicated in the late 1960s and early 1970s. Experience has shown that although marriage may be freely dissoluble, parenthood is not. Dealing with the most diffic",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W66817400",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Cambridge University Press eBooks",
+   "deps": [],
+   "abstract": "There are few areas of public policy in the Western world where there is as much turbulence as in family law. Often the disputes are seen in terms of an endless war between the genders. Reviewing developments over the last 30 years in North America, Europe and Australasia, Patrick Parkinson argues that, rather than just being about gender, the conflicts in family law derive from the breakdown of the model on which divorce reform was predicated in the late 1960s and early 1970s. Experience has shown that although marriage may be freely dissoluble, parenthood is not. Dealing with the most diffic",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 90,
+   "topics": [
+    "Family law",
+    "Law"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.15779/z38z92x",
+   "title": "Working The Crowd: Employment And Labor Law In The Crowdsourcing Industry",
+   "year": 2011,
+   "date": "2011-01-01",
+   "authors": [
+    "Felstiner, Alek"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W1608752663"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W1608752663"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "This Article confronts the thorny questions that arise in attempting to apply traditional employment and labor law to “crowdsourcing,” an emerging online labor model unlike any that has existed to this point. Crowdsourcing refers to the process of taking tasks that would normally be delegated to an employee and distributing them to a large pool of online workers, the “crowd,” in the form of an open call. The Article describes how crowdsourcing works, its advantages and risks, and why workers in particular subsections of the paid crowdsourcing industry may be denied the protection of employment",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W1608752663",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Berkeley journal of employment and labor law",
+   "deps": [],
+   "abstract": "This Article confronts the thorny questions that arise in attempting to apply traditional employment and labor law to “crowdsourcing,” an emerging online labor model unlike any that has existed to this point. Crowdsourcing refers to the process of taking tasks that would normally be delegated to an employee and distributing them to a large pool of online workers, the “crowd,” in the form of an open call. The Article describes how crowdsourcing works, its advantages and risks, and why workers in particular subsections of the paid crowdsourcing industry may be denied the protection of employment",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 351,
+   "topics": [
+    "Crowdsourcing",
+    "Labour law"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:e91eb96da601",
+   "title": "Confidentiality in international commercial arbitration",
+   "year": 2011,
+   "date": "2011-01-01",
+   "authors": [
+    "Ileana M. Smeureanu"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W572716326"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W572716326"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Introduction. Distinguishing Confidentiality from Privacy in International Commercial Arbitration: A Possible Definition. The Legal Basis of Confidentiality in International Commercial Arbitration. The Scope of the Duty to Maintain Confidentiality. Confidentiality in Comparative Court Practice. The Scope of the Duty to Maintain Confidentiality in the Rules of International Arbitration Institutions. Typology of Limitations to the Scope of Confidentiality. Actors Bound by the Duty to Maintain Confidentiality in International Arbitration. Breach of Confidentiality in International Commercial Arbi",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W572716326",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Wolters Kluwer eBooks",
+   "deps": [],
+   "abstract": "Introduction. Distinguishing Confidentiality from Privacy in International Commercial Arbitration: A Possible Definition. The Legal Basis of Confidentiality in International Commercial Arbitration. The Scope of the Duty to Maintain Confidentiality. Confidentiality in Comparative Court Practice. The Scope of the Duty to Maintain Confidentiality in the Rules of International Arbitration Institutions. Typology of Limitations to the Scope of Confidentiality. Actors Bound by the Duty to Maintain Confidentiality in International Arbitration. Breach of Confidentiality in International Commercial Arbi",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 60,
+   "topics": [
+    "Confidentiality",
+    "Arbitration"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:92251499294f",
+   "title": "Privacy Law Fundamentals",
+   "year": 2011,
+   "date": "2011-01-01",
+   "authors": [
+    "Daniel J. Solove",
+    "Paul M. Schwartz"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W1567334136"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W1567334136"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "An overview of privacy law -- Privacy and the media -- Privacy and law enforcement -- National security and foreign intelligence -- Health privacy -- Government records -- Financial data -- Consumer data -- Data security -- Education privacy -- Employment privacy -- International privacy law",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W1567334136",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Scholarly Commons - George Washington University Law School (George Washington University)",
+   "deps": [],
+   "abstract": "An overview of privacy law -- Privacy and the media -- Privacy and law enforcement -- National security and foreign intelligence -- Health privacy -- Government records -- Financial data -- Consumer data -- Data security -- Education privacy -- Employment privacy -- International privacy law",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 12,
+   "topics": [
+    "Privacy law",
+    "Information privacy"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/clp/cur010",
+   "title": "What is Family Law For?",
+   "year": 2011,
+   "date": "2011-01-01",
+   "authors": [
+    "Alison Diduck"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2015067204"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2015067204"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Some characterize family law as uncertain of its purpose or chaotic in its expression. In this article, I suggest that the chaos, plurality, even antinomies apparently expressed by ancillary relief judgments over the years are not evidence of uncertainty about law's purpose, but are simply shifts in the discursive frameworks within which a particular purpose remains constant. I propose here that family law's purpose is to determine responsibility for responsibility, including the responsibilities of individuals to each other and the responsibilities of families and the state and the community ",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2015067204",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Current Legal Problems",
+   "deps": [],
+   "abstract": "Some characterize family law as uncertain of its purpose or chaotic in its expression. In this article, I suggest that the chaos, plurality, even antinomies apparently expressed by ancillary relief judgments over the years are not evidence of uncertainty about law's purpose, but are simply shifts in the discursive frameworks within which a particular purpose remains constant. I propose here that family law's purpose is to determine responsibility for responsibility, including the responsibilities of individuals to each other and the responsibilities of families and the state and the community ",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 42,
+   "topics": [
+    "Family law",
+    "Obligation"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.3386/w16484",
+   "title": "Labor Laws and Innovation",
+   "year": 2010,
+   "date": "2010-10-01",
+   "authors": [
+    "Viral Acharya",
+    "Ramin Baghai",
+    "Krishnamurthy Subramanian"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W3124464689"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W3124464689"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Stringent labor laws can provide firms a commitment device to not punish short-run failures and thereby spur their employees to pursue value-enhancing innovative activities. Using patents and citations as proxies for innovation, we identify this effect by exploiting the time-series variation generated by staggered country-level changes in dismissal laws. We find that within a country, innovation and economic growth are fostered by stringent laws governing dismissal of employees, especially in the more innovation-intensive sectors. Firm-level tests within the United States that exploit a discon",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W3124464689",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "National Bureau of Economic Research",
+   "deps": [],
+   "abstract": "Stringent labor laws can provide firms a commitment device to not punish short-run failures and thereby spur their employees to pursue value-enhancing innovative activities. Using patents and citations as proxies for innovation, we identify this effect by exploiting the time-series variation generated by staggered country-level changes in dismissal laws. We find that within a country, innovation and economic growth are fostered by stringent laws governing dismissal of employees, especially in the more innovation-intensive sectors. Firm-level tests within the United States that exploit a discon",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 82,
+   "topics": [
+    "Law",
+    "Business"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.5131/ajcl.2010.0001",
+   "title": "Critical Directions in Comparative Family Law: Genealogies and Contemporary Studies of Family Law Exceptionalism",
+   "year": 2010,
+   "date": "2010-09-01",
+   "authors": [
+    "Janet Halley",
+    "Kerry Rittich"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W3125528381"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W3125528381"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "This is an Introduction to a Special Issue of the American Journal of Comparative Law, edited by Janet Halley. The central theme of the Special Issue is \"family law exceptionalism\": the myriad ways in which the family and its law are deemed, either descriptively or normatively, to be special. We argue that the nineteenth century emergence of Family Law as a distinct legal topic, influenced inter alia by Friedrich Carl von Savigny and carried around the world as part of the influence of German legal thought, was an intrinsic element of the rise of contract as the law of the market. Our comparat",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W3125528381",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "The American Journal of Comparative Law",
+   "deps": [],
+   "abstract": "This is an Introduction to a Special Issue of the American Journal of Comparative Law, edited by Janet Halley. The central theme of the Special Issue is \"family law exceptionalism\": the myriad ways in which the family and its law are deemed, either descriptively or normatively, to be special. We argue that the nineteenth century emergence of Family Law as a distinct legal topic, influenced inter alia by Friedrich Carl von Savigny and carried around the world as part of the influence of German legal thought, was an intrinsic element of the rise of contract as the law of the market. Our comparat",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 151,
+   "topics": [
+    "Exceptionalism",
+    "Family law"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.2307/j.ctt7rw5p",
+   "title": "The Judge as Political Theorist: Contemporary Constitutional Review",
+   "year": 2010,
+   "date": "2010-07-01",
+   "authors": [
+    "David Robertson"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2268139904"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2268139904"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "The Judge as Political Theorist examines opinions by constitutional courts in liberal democracies to better understand the logic and nature of constitutional review. David Robertson argues that the constitutional judge's role is nothing like that of the legislator or chief executive, or even the ordinary judge. Rather, constitutional judges spell out to society the implications--on the ground--of the moral and practical commitments embodied in the nation's constitution. Constitutional review, in other words, is a form of applied political theory. Robertson takes an in-depth look at constitutio",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2268139904",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Princeton University Press eBooks",
+   "deps": [],
+   "abstract": "The Judge as Political Theorist examines opinions by constitutional courts in liberal democracies to better understand the logic and nature of constitutional review. David Robertson argues that the constitutional judge's role is nothing like that of the legislator or chief executive, or even the ordinary judge. Rather, constitutional judges spell out to society the implications--on the ground--of the moral and practical commitments embodied in the nation's constitution. Constitutional review, in other words, is a form of applied political theory. Robertson takes an in-depth look at constitutio",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 136,
+   "topics": [
+    "Politics",
+    "Law"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:d6acde5c40d5",
+   "title": "Intellectual Property Law and the Sumptuary Code",
+   "year": 2010,
+   "date": "2010-02-01",
+   "authors": [
+    "Barton Beebe"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W149221826"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W149221826"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "This Article assesses intellectual property law’s emerging role as a modern form of sumptuary law. The Article observes that we have begun to rely on certain areas of intellectual property law to provide us with the means to preserve our conventional system of consumption-based social distinction, our sumptuary code, in the face of incipient social and technological conditions that threaten the viability of this code. Through sumptuary intellectual property law, we seek in particular to suppress the revolutionary social and cultural implications of our increasingly powerful copying technology.",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W149221826",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "bepress Legal Repository",
+   "deps": [],
+   "abstract": "This Article assesses intellectual property law’s emerging role as a modern form of sumptuary law. The Article observes that we have begun to rely on certain areas of intellectual property law to provide us with the means to preserve our conventional system of consumption-based social distinction, our sumptuary code, in the face of incipient social and technological conditions that threaten the viability of this code. Through sumptuary intellectual property law, we seek in particular to suppress the revolutionary social and cultural implications of our increasingly powerful copying technology.",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 102,
+   "topics": [
+    "Intellectual property",
+    "Law"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.15779/z38541p",
+   "title": "Prosser's Privacy Law: A Mixed Legacy",
+   "year": 2010,
+   "date": "2010-01-01",
+   "authors": [
+    "Richards, Neil M.",
+    "Solove, Daniel J."
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W1573573927"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W1573573927"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "This Article examines the complex ways in which William Prosser shaped the development of the American law of tort privacy. Although Prosser certainly gave tort privacy an order and legitimacy that it had previously lacked, he also stunted its development in ways that limited its ability to adapt to the problems of the Information Age. His skepticism about privacy, as well as his view that tort privacy lacked conceptual coherence, led him to categorize the law into a set of four narrow categories and strip it of any guiding concept to shape its future development. Prosser's legacy for tort pri",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W1573573927",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "California Law Review",
+   "deps": [],
+   "abstract": "This Article examines the complex ways in which William Prosser shaped the development of the American law of tort privacy. Although Prosser certainly gave tort privacy an order and legitimacy that it had previously lacked, he also stunted its development in ways that limited its ability to adapt to the problems of the Information Age. His skepticism about privacy, as well as his view that tort privacy lacked conceptual coherence, led him to categorize the law into a set of four narrow categories and strip it of any guiding concept to shape its future development. Prosser's legacy for tort pri",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 113,
+   "topics": [
+    "Tort",
+    "Law"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/oxfordhb/9780199208425.003.0006",
+   "title": "The Global Spread of Constitutional Review",
+   "year": 2009,
+   "date": "2009-09-02",
+   "authors": [
+    "Tom Ginsburg"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W1848252165"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W1848252165"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Constitutional review, the power of courts to strike down incompatible legislation and administrative action, is an innovation of the American constitutional order that has become a norm of democratic constitution writing. Some political systems, such as the United States', have developed vigorous constitutional review, even without an explicit textual mandate. Judicial review originates as an expression of Anglo-American natural law tradition in an age of positive legislation. We can characterize the traditional theories for the spread of constitutional review as institutional–functional or i",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W1848252165",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Oxford University Press eBooks",
+   "deps": [],
+   "abstract": "Constitutional review, the power of courts to strike down incompatible legislation and administrative action, is an innovation of the American constitutional order that has become a norm of democratic constitution writing. Some political systems, such as the United States', have developed vigorous constitutional review, even without an explicit textual mandate. Judicial review originates as an expression of Anglo-American natural law tradition in an age of positive legislation. We can characterize the traditional theories for the spread of constitutional review as institutional–functional or i",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 161,
+   "topics": [
+    "Constitution",
+    "Mandate"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.2202/1938-2545.1037",
+   "title": "De-Territorializing Labor Law",
+   "year": 2009,
+   "date": "2009-07-01",
+   "authors": [
+    "Guy Mundlak"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2049034363"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2049034363"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Labor law was traditionally a domestic project, defined on the basis of a geographic territory or a synthetic community; its norms were determined by the state and applied to employers and workers who resided within the state. Commonly, labor law is administered on a territorial basis, applies to incoming workers, and stops at the borders in respect of other states' sovereignty when capital migrates. Globalization affects the background in which labor law operates, including the increased interdependence of markets, the constitution of communities that transcend national borders, and the devel",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2049034363",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Law & Ethics of Human Rights",
+   "deps": [],
+   "abstract": "Labor law was traditionally a domestic project, defined on the basis of a geographic territory or a synthetic community; its norms were determined by the state and applied to employers and workers who resided within the state. Commonly, labor law is administered on a territorial basis, applies to incoming workers, and stops at the borders in respect of other states' sovereignty when capital migrates. Globalization affects the background in which labor law operates, including the increased interdependence of markets, the constitution of communities that transcend national borders, and the devel",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 43,
+   "topics": [
+    "Globalization",
+    "Sovereignty"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:78e81a2ea22e",
+   "title": "Constitutional Review under the UK Human Rights Act",
+   "year": 2009,
+   "date": "2009-05-07",
+   "authors": [
+    "Aileen Kavanagh"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W631662096"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W631662096"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "1. Introduction Part I. Questions of Interpretation: 2. Sections 3 and 4 HRA: the early case-law 3. Interpretation after Ghaidan v. Mendoza 4. Section 3(1) as a strong presumption of statutory interpretation 5. The interplay between s.3 and s.4 6. The duty of the courts under s.2(1) Part II. Questions of Deference: 7. The nature and grounds of judicial deference 8. Deference in particular contexts 9. Proportionality and deference under the Human Rights Act Part III. Questions of Constitutional Status and Legitimacy: 10. The nature and status of the HRA 11. Parliamentary sovereignty and the HRA",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W631662096",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "",
+   "deps": [],
+   "abstract": "1. Introduction Part I. Questions of Interpretation: 2. Sections 3 and 4 HRA: the early case-law 3. Interpretation after Ghaidan v. Mendoza 4. Section 3(1) as a strong presumption of statutory interpretation 5. The interplay between s.3 and s.4 6. The duty of the courts under s.2(1) Part II. Questions of Deference: 7. The nature and grounds of judicial deference 8. Deference in particular contexts 9. Proportionality and deference under the Human Rights Act Part III. Questions of Constitutional Status and Legitimacy: 10. The nature and status of the HRA 11. Parliamentary sovereignty and the HRA",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 258,
+   "topics": [
+    "Deference",
+    "Presumption"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.2139/ssrn.1333621",
+   "title": "Labor Laws and Innovation",
+   "year": 2009,
+   "date": "2009-01-01",
+   "authors": [
+    "Viral V. Acharya",
+    "Ramin Baghai",
+    "Krishnamurthy Subramanian"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2031004422"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2031004422"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Abstract not available",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2031004422",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "SSRN Electronic Journal",
+   "deps": [],
+   "abstract": "",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 39,
+   "topics": [
+    "Law",
+    "Economics"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/acprof:oso/9780199237791.001.0001",
+   "title": "The Voice of a Child in Family Law Disputes",
+   "year": 2008,
+   "date": "2008-12-18",
+   "authors": [
+    "Patrick Parkinson",
+    "Judy Cashmore"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W635664299"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W635664299"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "This book examines whether and how children should be involved in the process of resolving family law disputes. Although there is widespread acceptance in the Western world that the views of children should be taken into account, and that the weight given to those views should depend on their age and maturity, there is much less agreement about how children's voices should be heard and the purposes for which they are to be heard. This book examines these issues, drawing upon empirical data from interviews which explore the views and experiences of children, parents, counsellors, mediators, law",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W635664299",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Oxford University Press eBooks",
+   "deps": [],
+   "abstract": "This book examines whether and how children should be involved in the process of resolving family law disputes. Although there is widespread acceptance in the Western world that the views of children should be taken into account, and that the weight given to those views should depend on their age and maturity, there is much less agreement about how children's voices should be heard and the purposes for which they are to be heard. This book examines these issues, drawing upon empirical data from interviews which explore the views and experiences of children, parents, counsellors, mediators, law",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 120,
+   "topics": [
+    "Active listening",
+    "Competence (human resources)"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.5131/ajcl.2007.0001",
+   "title": "The CISG, European Contract Law and the Development of a World Contract Law",
+   "year": 2008,
+   "date": "2008-12-01",
+   "authors": [
+    "MICHAEL JOACHIM BONELL"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2011649271"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2011649271"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "The United Nations Convention on Contracts for the International Sale of Goods (CISG), though promulgated more than a quarter of a century ago in an entirely different socio-economic and political environment, remains a landmark in the international unification process. Adopted by seventy countries, including most of the major trading nations, the CISG has not only achieved the status of a veritable world sales law but has also led a number of States to modernize their domestic sales laws. In addition, it heavily influenced the EC Consumer Sales Directive in Europe and is a source of inspirati",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2011649271",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "The American Journal of Comparative Law",
+   "deps": [],
+   "abstract": "The United Nations Convention on Contracts for the International Sale of Goods (CISG), though promulgated more than a quarter of a century ago in an entirely different socio-economic and political environment, remains a landmark in the international unification process. Adopted by seventy countries, including most of the major trading nations, the CISG has not only achieved the status of a veritable world sales law but has also led a number of States to modernize their domestic sales laws. In addition, it heavily influenced the EC Consumer Sales Directive in Europe and is a source of inspirati",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 507,
+   "topics": [
+    "Directive",
+    "Legislature"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:dc92449828ae",
+   "title": "Global Intellectual Property Law",
+   "year": 2008,
+   "date": "2008-11-01",
+   "authors": [
+    "Graham Dutfield",
+    "Uma Suthersanen"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W641365397"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W641365397"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Contents: Foreword Part I: The Status Quo and its Origins 1. The Globalisation of Intellectual Property 2. The International Law and Political Economy of Intellectual Property Part II: Principles of Intellectual Property 3. Legal, Philosophical and Economic Justifications 4. Copyright 5. Patents and Trade Secrets 6. Trade Marks 7. Designs 8. Other Intellectual Property Rights Part III: Themes and Threads 9. International Human Rights and Intellectual Property 10. Intellectual Property and Development 11. Information Technologies and the Internet 12. Education, Culture and Knowledge 13. Biology",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W641365397",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "",
+   "deps": [],
+   "abstract": "Contents: Foreword Part I: The Status Quo and its Origins 1. The Globalisation of Intellectual Property 2. The International Law and Political Economy of Intellectual Property Part II: Principles of Intellectual Property 3. Legal, Philosophical and Economic Justifications 4. Copyright 5. Patents and Trade Secrets 6. Trade Marks 7. Designs 8. Other Intellectual Property Rights Part III: Themes and Threads 9. International Human Rights and Intellectual Property 10. Intellectual Property and Development 11. Information Technologies and the Internet 12. Education, Culture and Knowledge 13. Biology",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 180,
+   "topics": [
+    "Intellectual property",
+    "Status quo"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1093/acprof:oso/9780199535422.001.0001",
+   "title": "Family Law and Personal Life",
+   "year": 2007,
+   "date": "2007-12-20",
+   "authors": [
+    "John Eekelaar"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W1592990294"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W1592990294"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "The book sees the governance of personal relationships as the exercise of power, from the traditional assumptions of patriarchy and the control one generation seeks to exercise over its successor, to the ideology of welfarism, where state institutions protect the interests of the vulnerable in accordance with its own perceptions of their interests. It argues that perceptions of rights are a significant counterpoise to such exercises of power. Against that background, it explores the interrelationship between the regulation by law of people's personal lives and the values of friendship, truth, ",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W1592990294",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Oxford University Press eBooks",
+   "deps": [],
+   "abstract": "The book sees the governance of personal relationships as the exercise of power, from the traditional assumptions of patriarchy and the control one generation seeks to exercise over its successor, to the ideology of welfarism, where state institutions protect the interests of the vulnerable in accordance with its own perceptions of their interests. It argues that perceptions of rights are a significant counterpoise to such exercises of power. Against that background, it explores the interrelationship between the regulation by law of people's personal lives and the values of friendship, truth, ",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 129,
+   "topics": [
+    "Family law",
+    "Power (physics)"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1017/cbo9780511487484",
+   "title": "Legal Ethics and Human Dignity",
+   "year": 2007,
+   "date": "2007-09-13",
+   "authors": [
+    "David Luban"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W615815969"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W615815969"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "David Luban is one of the world's leading scholars of legal ethics. In this collection of his most significant papers he ranges over such topics as the moral psychology of organisational evil, the strengths and weaknesses of the adversary system, and jurisprudence from the lawyer's point of view. His discussion combines philosophical argument, legal analysis and many cases drawn from actual law practice, and he defends a theory of legal ethics that focuses on lawyers' role in enhancing human dignity and human rights. In addition to an analytical introduction, the volume includes two major prev",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W615815969",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Cambridge University Press eBooks",
+   "deps": [],
+   "abstract": "David Luban is one of the world's leading scholars of legal ethics. In this collection of his most significant papers he ranges over such topics as the moral psychology of organisational evil, the strengths and weaknesses of the adversary system, and jurisprudence from the lawyer's point of view. His discussion combines philosophical argument, legal analysis and many cases drawn from actual law practice, and he defends a theory of legal ethics that focuses on lawyers' role in enhancing human dignity and human rights. In addition to an analytical introduction, the volume includes two major prev",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 150,
+   "topics": [
+    "Dignity",
+    "Jurisprudence"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:d2cc553c7017",
+   "title": "Tort Law and Moral Luck",
+   "year": 2007,
+   "date": "2007-01-01",
+   "authors": [
+    "John C. P. Goldberg",
+    "Benjamin C. Zipursky"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2132426198"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2132426198"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "On its face, tort law is a law of wrongs. The word \"tort\" means wrong.'Before tort was identified as a legal category in its own right, torts were known as \"private wrongs.\" 2 Judicial opinions in modern tort cases speak of defendants who owe duties to refrain from wrongful conduct. Courts seek to determine whether those duties have t Associate Dean for Research and Professor, Vanderbilt Law School.",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2132426198",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Cornell law review/The Cornell law quarterly",
+   "deps": [],
+   "abstract": "On its face, tort law is a law of wrongs. The word \"tort\" means wrong.'Before tort was identified as a legal category in its own right, torts were known as \"private wrongs.\" 2 Judicial opinions in modern tort cases speak of defendants who owe duties to refrain from wrongful conduct. Courts seek to determine whether those duties have t Associate Dean for Research and Professor, Vanderbilt Law School.",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 98,
+   "topics": [
+    "Tort",
+    "Luck"
+   ],
+   "candidates": []
+  }
+ ],
+ "edges": [],
+ "problems": {},
+ "status": {
+  "lastSuccessfulSource": "2026-12-10T21:23:39+00:00",
+  "note": "Harvested live (daily); 90 new records merged into 8 existing."
+ },
+ "config": {
+  "openalex_queries": [
+   "contract law",
+   "tort law",
+   "constitutional review",
+   "legal ethics",
+   "intellectual property law",
+   "labor law",
+   "commercial arbitration",
+   "privacy law",
+   "family law"
+  ],
+  "rss_feeds": []
+ }
+}

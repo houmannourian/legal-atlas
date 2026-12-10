@@ -1,0 +1,16 @@
+{
+ "openalex_queries": [
+  "contract law",
+  "tort law",
+  "constitutional review",
+  "legal ethics",
+  "intellectual property law",
+  "labor law",
+  "commercial arbitration",
+  "privacy law",
+  "family law"
+ ],
+ "rss_feeds": [],
+ "openalex_enabled": true,
+ "max_records": 200
+}

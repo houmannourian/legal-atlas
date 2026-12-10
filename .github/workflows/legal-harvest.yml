@@ -1,0 +1,42 @@
+name: Update and publish Legal Atlas
+
+on:
+  schedule:
+    # every day at 06:17 UTC (twice daily is enough for a bibliography)
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Harvest tag (e.g. manual, weekly, backfill)"
+        required: false
+        default: "manual"
+
+permissions:
+  contents: write
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Harvest live legal records (OpenAlex + RSS)
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          MODE="${{ github.event.inputs.mode }}"
+          [ -z "$MODE" ] && MODE="scheduled"
+          python scripts/legal_harvest.py --mode "$MODE"
+
+      - name: Commit updated catalog
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "legal-atlas-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add index.html data/legal_catalog.json
+          git diff --staged --quiet || git commit -m "chore: harvest legal records (${{ github.event.inputs.mode == '' && 'scheduled' || github.event.inputs.mode }})"
+          git push
