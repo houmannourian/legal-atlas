@@ -288,9 +288,13 @@ def fetch_rss_feeds(feeds):
 
 
 def load_config():
-    path = os.path.join(DATA_DIR, "settings.json")  # NEW: check settings.json first (for external management)
-    if not os.path.exists(path):
-        path = os.path.join(DATA_DIR, "config.json")
+    # User-added sources: root of repo (exported from the settings UI) OR data/settings.json
+    candidates = [
+        os.path.join(ROOT, "settings.json"),
+        os.path.join(DATA_DIR, "settings.json"),
+        os.path.join(DATA_DIR, "config.json"),
+    ]
+    path = next((p for p in candidates if os.path.exists(p)), candidates[0])
     default = {
         "openalex_queries": [
             "contract law", "tort law", "constitutional review",
@@ -306,14 +310,19 @@ def load_config():
         except Exception as e:
             print(f"  [warn] config.json unreadable: {e}", file=sys.stderr, flush=True)
             user_cfg = {}
-        # Support both direct keys and _usage nested structure
+        # Support both _usage nested structure (older) and root-level keys (new UI export)
         cfg_data = user_cfg
         if isinstance(cfg_data.get("_usage"), dict):
             cfg_data = cfg_data["_usage"]
-        
+
         for k in ("openalex_queries", "rss_feeds"):
-            if isinstance(user_cfg.get(k), list) and user_cfg[k]:
-                default[k] = user_cfg[k]
+            val = cfg_data.get(k) or user_cfg.get(k)
+            if isinstance(val, list) and val:
+                default[k] = val
+        # Newer format: openalex_queries_extra is ADDED to the base query list
+        extra_q = (cfg_data.get("openalex_queries_extra") or user_cfg.get("openalex_queries_extra"))
+        if isinstance(extra_q, list) and extra_q:
+            default["openalex_queries"] = default["openalex_queries"] + [str(q).strip() for q in extra_q if str(q).strip()]
     return default
 
 

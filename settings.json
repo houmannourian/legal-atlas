@@ -1,15 +1,5 @@
 {
-  "_comment": "مدیریت منابع برای جمع‌آوری — هر بار که این فایل را ویرایش کنید، در harvest بعدی اعمال می‌شود.",
-  "_usage": {
-    "rss_feeds": [
-      "https://example-iran-journal.ir/feed.xml",
-      "https://another-source.org/rss"
-    ],
-    "openalex_queries_extra": [
-      "law of contracts iraq",
-      "constitutional law iran", 
-      "islamic finance"
-    ]
-  },
-  "_instructions": "در آرایه‌های rss_feeds و openalex_queries_extra لیست جدید را وارد کنید. اگر فقط یک خط برای هر مورد است، همان یک عنصر می‌تواند باشد."
+  "_comment": "منابع harvest. از منوی تنظیمات در وب‌سایت منابع اضافه کنید، سپس «Export» را بزنید و محتوای JSON دانلود/کپی شده را اینجا Paste کنید.",
+  "openalex_queries_extra": [],
+  "rss_feeds": []
 }

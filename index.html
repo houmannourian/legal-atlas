@@ -198,115 +198,97 @@ function testConfigSummary(){
 }
 </script>
 
-</bod,['settings','تنظیمات منابع جمع‌آوری','🔧']></html>
-
-<script>
-// Settings page logic: manage sources with name/label and optional API credentials
-function loadExistingSources(){try{return JSON.parse(localStorage.getItem('legal_sources')||'[]')}catch(e){return []}}
-function saveSources(list){try{localStorage.setItem('legal_sources',JSON.stringify(list))}catch(e){console.error("Failed to save:",e)}}
-
-// Render existing sources list
-function renderSourceList(sources){const container=document.getElementById('sourceItemsContainer');if(!container)return;let html='';for(const s of sources){html+=`<div class="chip"><b>${esc(s.name||'بدون نام')}</b> (${s.type||'unknown'}) ${s.url?': '+s.url.slice(0,40):''}</div>`}
-if(html==='') html='<p class="muted">هنوز هیچ منبعی اضافه نشده است.</p>';container.innerHTML=html;}
-
-// Toggle form visibility and fields based on type selection
-function setupForm(){document.getElementById('btnAddSource').addEventListener('click',()=>{document.getElementById('sourceFormPanel').style.display='block';});document.getElementById('sourceType').addEventListener('change',(e)=>{const t=e.target.value;['urlFieldGroup','apiKeyFieldGroup'].forEach(id=>{const el=document.getElementById(id);if(el)el.style.display=t==='api_keyed'?'none':(t==='rss'?'block':'none');});});}
-
-// Save new source
-function addSource(){const name=document.getElementById('sourceName').value.trim();const type=document.getElementById('sourceType').value;let url='';let key='';let pass='';
-if(type==='rss'){url=document.getElementById('sourceUrl').value.trim();}else if(type==='api_keyed'){url=document.getElementById('sourceApiUrl').value.trim();key=document.getElementById('sourceApiKey').value||'';pass=document.getElementById('sourcePassword').value||'';}
-
-if(!name||!type){showStatusError();return;}
-
-const sources=loadExistingSources();sources.push({id:Date.now(),name:name,type:type,url:url,apiKey:key,password:pass});saveSources(sources);renderSourceList(sources);document.getElementById('btnSaveSource').textContent='✅ ذخیره شد';setTimeout(()=>resetForm(),1500);}
-
-function resetForm(){['sourceName','sourceUrl','sourceApiUrl','sourceApiKey','sourcePassword'].forEach(id=>{const el=document.getElementById(id);if(el)el.value=''});document.getElementById('sourceFormPanel').style.display='none';document.getElementById('formStatusMsg').innerHTML='';}
-
-function showStatusError(){document.getElementById('formStatusMsg').innerHTML='<span class="warn">لطفاً نام و نوع منبع را وارد کنید.</span>';}
-
-// Initialize on page load
-document.addEventListener('DOMContentLoaded',()=>{renderSourceList(loadExistingSources());setupForm();});
-</script>
-
-
-<script>
-// Settings management - simple localStorage-based approach for now
-function loadSources(){return C.config.rss_feeds||[];}
-function saveSources(sources){try{localStorage.setItem('legal_sources',JSON.stringify(sources))}catch(e){}}
-
-document.addEventListener('DOMContentLoaded',()=>{
-  const btnAdd=document.getElementById('btnAddSource'), 
-        formPanel=document.getElementById('settingsSourceFormPanel');
-  
-  if(btnAdd&&formPanel){
-    btnAdd.addEventListener('click',()=>{
-      formPanel.style.display='block';
-      document.getElementById('sourceName').focus();
-    });
-    
-    const btnSave=document.getElementById('btnSaveSource'),
-          testBtn=document.getElementById('btnTestRssSource');
-    
-    if(btnSave) btnSave.addEventListener('click',(e)=>{
-      e.preventDefault();
-      const name=document.getElementById('sourceName').value.trim(),
-            type=document.getElementById('sourceType').value,
-            url=document.getElementById('sourceUrl').value.trim();
-      
-      if(!name||!type){alert('لطفاً نام و نوع منبع را وارد کنید');return;}
-      
-      // Generate unique ID
-      const id=Math.random().toString(36).substr(2,9);
-      saveSources({id,name,type,url});
-      
-      alert('منبع "" + name + '" اضافه شد. در harvest بعدی اعمال می‌شود.');
-      formPanel.style.display='none';
-    });
-    
-    if(testBtn) testBtn.addEventListener('click',()=>{
-      const url=document.getElementById('sourceUrl').value.trim();
-      document.getElementById('testResultMsg').innerHTML='Testing connection...';
-      
-      setTimeout(()=>{
-        fetch(url,{method:'HEAD'})
-          .then(r=>{
-            document.getElementById('testResultMsg').innerHTML=
-              r.ok ? '✅ اتصال موفق! HTTP '+r.status : 
-                      '❌ خطا: HTTP '+r.status;
-          })
-          .catch(err=>{
-            document.getElementById('testResultMsg').innerHTML='❌ خطای اتصال';
-          });
-      },100);
-    });
-  }
-});
-</script>
-
-</body>
-
-<script>
-// Settings management for sources - simple form-based UI
-function loadSources(){try{return JSON.parse(localStorage.getItem('legal_sources')||'[]')}catch(e){return []}}
-function saveSources(list){try{localStorage.setItem('legal_sources',JSON.stringify(list))}catch(e){console.error("Save failed:",e)}}
-
-function renderSourceList(){const container=document.getElementById('settingsSourceList');if(!container)return;let html='';for(const s of loadSources()){html+=`<div class="chip"><b>${esc(s.name||'بدون نام')}</b> (${s.type}) ${s.url?': '+esc(String(s.url).slice(0,40)):''} </div>`;}
-if(html==='') html='<p class="muted">هنوز هیچ منبعی اضافه نشده است.</p>';container.innerHTML=html;}
-
-function addSource(){const name=document.getElementById('sourceName').value.trim();const type=document.getElementById('sourceType').value;let url='',key='',pass='';
-if(type==='rss'){url=document.getElementById('sourceUrl').value.trim();}else if(type==='api_keyed'){url=document.getElementById('sourceApiUrl').value.trim();key=document.getElementById('sourceApiKey').value||'';pass=document.getElementById('sourcePassword').value||'';}
-
-if(!name||!type){alert('لطفاً نام و نوع منبع را وارد کنید');return;}
-
-const sources=loadSources();sources.push({id:Date.now(),name:type.toUpperCase()?name:name,type:type,url:url,apiKey:key,password:pass});saveSources(sources);renderSourceList();
-document.getElementById('btnSaveSource').textContent='✅ ذخیره شد';setTimeout(()=>resetForm(),1500);}
-
-function resetForm(){['sourceName','sourceUrl','sourceApiUrl','sourceApiKey','sourcePassword'].forEach(id=>{const el=document.getElementById(id);if(el)el.value=''});document.getElementById('settingsSourceFormPanel').style.display='none';}
-
-// Initialize on page load if settings page exists
+</body><script>
+/* ========================================================================
+   PAGE ROUTING — settings page is a real view, not an injected fragment
+======================================================================== */
+function showPage(key){
+  document.querySelectorAll('.page').forEach(el=>el.style.display='none');
+  const p=document.getElementById('page-'+key); if(p){p.style.display='block';}
+  window.scrollTo(0,0);
+}
 window.addEventListener('DOMContentLoaded',()=>{
-  if(document.getElementById('settingsSourceList')) renderSourceList();
-  if(document.getElementById('btnAddSource')) document.getElementById('btnAddSource').addEventListener('click',()=>document.getElementById('settingsSourceFormPanel').style.display='block');
+  showPage('overview');
+  initSourceForm();
 });
 </script>
 
+<script>
+/* ========================================================================
+   Source settings — localStorage draft + export for harvest.py
+======================================================================== */
+const SS_KEY='legal_sources_draft_v2';
+const getDraft=()=>{try{return JSON.parse(localStorage.getItem(SS_KEY)||'[]')}catch(e){return []}};
+const saveDraft=s=>localStorage.setItem(SS_KEY,JSON.stringify(s));
+
+function renderSourceList(){
+  const el=document.getElementById('settingsSourceList'); if(!el) return;
+  const list=getDraft();
+  el.innerHTML = list.length ? '' : '<div class="empty">هنوز هیچ منبعی اضافه نشده است.</div>';
+  for(const s of list){
+    const row=document.createElement('div'); row.className='watch-item';
+    row.style.borderBottom='1px solid var(--line)'; row.style.padding='10px 0';
+    let meta = s.type==='rss' ? 'فید RSS/Atom' : (s.type==='openalex_query' ? 'جستجوی OpenAlex' : 'API');
+    if(s.url) meta += ' — '+String(s.url).slice(0,50);
+    row.innerHTML = '<div style="flex:1"><b>'+esc(s.name)+'</b><br><small class="muted">'+meta+'</small></div>'
+      + '<button type="button" class="chip" data-del="'+s.id+'">حذف</button>';
+    el.appendChild(row);
+  }
+  el.querySelectorAll('button[data-del]').forEach(b=>{
+    b.addEventListener('click',()=>{
+      saveDraft(getDraft().filter(x=>String(x.id)!==b.dataset.del));
+      renderSourceList(); toast('منبع حذف شد.');
+    });
+  });
+}
+
+function toast(msg){let t=document.getElementById('toast'); if(!t) return; t.textContent=msg; t.style.display='block'; clearTimeout(t._h); t._h=setTimeout(()=>t.style.display='none',2500);}
+
+function initSourceForm(){
+  const panel=document.getElementById('settingsSourceFormPanel'), btnAdd=document.getElementById('btnAddSource');
+  if(!panel||!btnAdd) return;
+  const sync=()=>{
+    const t=(document.getElementById('sourceType')||{}).value||'rss';
+    ['grp_url','grp_apikey','grp_password'].forEach(id=>{const g=document.getElementById(id); if(g) g.style.display = (t==='openalex_query'||t==='api') ? 'none' : 'block';});
+  };
+  const typeSel=document.getElementById('sourceType'); if(typeSel) typeSel.addEventListener('change',sync); sync();
+  btnAdd.addEventListener('click',()=>{panel.style.display='block'; document.getElementById('sourceName')?.focus();});
+
+  const saveBtn=document.getElementById('btnSaveSource'), copyBtn=document.getElementById('btnCopyExport'), dlBtn=document.getElementById('btnDownloadExport');
+  if(saveBtn) saveBtn.addEventListener('click',(e)=>{
+    e.preventDefault();
+    const g=id=>(document.getElementById(id)||{}).value?.trim()||'';
+    const name=g('sourceName'), type=g('sourceType')||'rss', url=g('sourceUrl');
+    if(!name){toast('نام منبع الزامی است.'); return;}
+    if(type==='rss' && !url){toast('آدرس فید برای منبع RSS الزامی است.');}
+    else if(type==='rss' && !/^https?:\/\//i.test(url)){toast('آدرس باید با http:// یا https:// شروع شود.');}
+    getDraft().push({id:'s'+Date.now()+Math.random().toString(36).slice(2,6), name, type, url, api_key:g('sourceApiKey'), password:g('sourcePassword')});
+    saveDraft(getDraft()); renderSourceList(); resetForm(); panel.style.display='none';
+    toast('✅ منبع ذخیره شد. برای اعمال روی harvest در پایین صفحه «Export» را بزنید.');
+  });
+  if(copyBtn) copyBtn.addEventListener('click',()=>{
+    const txt=buildSettingsJson(); navigator.clipboard?.writeText(txt).then(()=>toast('JSON کپی شد. آن را Paste و commit کنید.'),()=>fallbackCopy(txt));
+  });
+  if(dlBtn) dlBtn.addEventListener('click',()=>{
+    const blob=new Blob([buildSettingsJson()],{type:'application/json'});
+    const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='settings.json'; document.body.appendChild(a); a.click(); a.remove();
+    toast('settings.json دانلود شد. آن را به ریشه مخزن اضافه و commit کنید.');
+  });
+}
+
+// Build the settings payload that harvest.py consumes (root-level keys)
+function buildSettingsJson(){
+  const src=getDraft();
+  const rss=src.filter(s=>s.type==='rss'&&s.url).map(s=>{const o={url:s.url,name:s.name}; if(s.api_key)o.api_key=s.api_key; if(s.password)o.password=s.password; return o;});
+  const queries=src.filter(s=>s.type==='openalex_query').map(s=>s.name);
+  const out={
+    _comment:"مدیریت منابع برای harvest — از فرم تنظیمات وب ساخته شده.",
+    openalex_queries_extra: queries,
+    rss_feeds: rss
+  };
+  return JSON.stringify(out,null,1);
+}
+
+function fallbackCopy(txt){const t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();toast('JSON کپی شد.');}
+</script>
+</body></html>
