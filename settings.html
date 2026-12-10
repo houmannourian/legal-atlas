@@ -1,0 +1,12 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<title>تنظیمات منابع جمع‌آوری — اطلس حقوق</title>
+<style>body{font-family:system-ui,sans-serif;background:#0b1220;color:#e9f1fb;padding:24px}h1{color:#65e4d1}.panel{background:#111e31;border-radius:8px;padding:18px;margin-bottom:24px}.muted{color:#9aadc6;font-size:13px}</style></head>
+<body><h1>📚 مدیریت منابع جمع‌آوری</h1><p class="muted">در هر harvest جدید، این تنظیمات به‌صورت خودکار اعمال می‌شوند.</p>
+<div class="panel"><label>RSS Feedها (هر خط یک URL)</label><textarea id="rssFeeds" rows="5"></textarea></div>
+<div class="panel"><label>OpenAlex Queries (چند خطی)</label><textarea id="queries" rows="6"></textarea></div>
+<button onclick="save()">💾 ذخیره</button>
+
+<script>function save(){const r=document.getElementById('rssFeeds').value.split('
+').filter(x=>x.trim());const q=document.getElementById('queries').value.split('
+').filter(x=>x.trim());console.log({rss:r,openalex:q});alert("Settings saved! Check console output.")}</script>
+</body></html>

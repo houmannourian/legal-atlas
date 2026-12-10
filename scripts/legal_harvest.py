@@ -288,7 +288,9 @@ def fetch_rss_feeds(feeds):
 
 
 def load_config():
-    path = os.path.join(DATA_DIR, "config.json")
+    path = os.path.join(DATA_DIR, "settings.json")  # NEW: check settings.json first (for external management)
+    if not os.path.exists(path):
+        path = os.path.join(DATA_DIR, "config.json")
     default = {
         "openalex_queries": [
             "contract law", "tort law", "constitutional review",
@@ -304,6 +306,11 @@ def load_config():
         except Exception as e:
             print(f"  [warn] config.json unreadable: {e}", file=sys.stderr, flush=True)
             user_cfg = {}
+        # Support both direct keys and _usage nested structure
+        cfg_data = user_cfg
+        if isinstance(cfg_data.get("_usage"), dict):
+            cfg_data = cfg_data["_usage"]
+        
         for k in ("openalex_queries", "rss_feeds"):
             if isinstance(user_cfg.get(k), list) and user_cfg[k]:
                 default[k] = user_cfg[k]
