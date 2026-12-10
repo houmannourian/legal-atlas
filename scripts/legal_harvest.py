@@ -220,12 +220,37 @@ def merge(existing, new):
 
 
 # ---------------- main -------------------------------------------------------
+def fill_catalog_completeness(catalog_obj):
+    """The page JS expects: schema, topics, papers, edges, problems, status,
+    config{literature_queries,...}. Fill any missing keys from legal_seed.json."""
+    seed_path = os.path.join(DATA_DIR, "legal_seed.json")
+    if os.path.exists(seed_path):
+        try:
+            seed = json.load(open(seed_path, encoding="utf-8"))
+        except Exception:
+            seed = {}
+    else:
+        seed = {}
+    for key, default in (("topics", []), ("edges", []), ("problems", {})):
+        if not catalog_obj.get(key):
+            catalog_obj[key] = seed.get(key) or default
+    cfg = catalog_obj.get("config") or {}
+    seed_cfg = (seed.get("config") or {}) if isinstance(seed, dict) else {}
+    merged_cfg = {**seed_cfg, **{k: v for k, v in cfg.items() if v}}
+    merged_cfg.setdefault("literature_queries", seed_cfg.get("literature_queries", []))
+    merged_cfg.setdefault("arxiv_queries", [])
+    merged_cfg.setdefault("venues", seed_cfg.get("venues", []))
+    catalog_obj["config"] = merged_cfg
+    return catalog_obj
+
+
 def inject_into_html(catalog_obj):
     """Rewrite the embedded catalog JSON inside index.html (schema v3)."""
     if not os.path.exists(HTML_PATH):
         print("  [warn] index.html missing; skipping HTML injection",
               file=sys.stderr, flush=True)
         return False
+    catalog_obj = fill_catalog_completeness(catalog_obj)
     html = open(HTML_PATH, encoding="utf-8").read()
     new_json = json.dumps(catalog_obj, ensure_ascii=False)
     pat = re.compile(
