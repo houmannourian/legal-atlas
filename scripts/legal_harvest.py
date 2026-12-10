@@ -73,28 +73,92 @@ def _reconstruct_abstract(inv):
 # ---------------- curated Persian topics -> OpenAlex concept keywords ------
 TOPIC_MAP = [
     ("حقوق اساسی", ["constitutional law", "constitution", "fundamental rights",
-                    "judicial review", "civil liberties", "human rights"]),
+                    "judicial review", "civil liberties", "human rights",
+                    "separation of powers", "rule of law", "sovereignty"]),
     ("قراردادها", ["contract law", "contracts", "agreement", "obligation",
-                   "enforcement of contracts", "consumer contract"]),
+                   "enforcement of contracts", "consumer contract", "unconscionability",
+                   "misrepresentation", "smart contract", "warranties"]),
     ("مسئولیت مدنی", ["tort law", "tort", "negligence", "liability", "damage",
-                      "wrongful"], ),
+                      "punitive damages", "harm", "injury", "defamation"]),
     ("تفسیر قانون", ["statutory interpretation", "legislation", "law-making",
-                     "legal interpretation", "regulation", "rule of law"]),
+                     "legal interpretation", "regulation", "statute", "law reform",
+                     "codification"]),
     ("حقوق بین‌الملل", ["international law", "international legal", "treaty",
-                        "sovereignty", "diplomatic", "cross-border"]),
+                        "diplomatic", "cross-border", "sanctions", "trade law",
+                        "global governance", "extraterritorial"]),
     ("آراء قضایی", ["case law", "judgments", "jurisprudence", "litigation",
-                    "court decision", "judicial system", "precedent"]),
+                    "court decision", "judicial system", "precedent", "appeal",
+                    "dispute resolution", "arbitration", "adjudication"]),
+    ("ملکیت فکری", ["intellectual property", "patent law", "copyright",
+                     "trademark", "trade secret", "innovation policy"]),
+    ("حقوق کار", ["labour law", "labor law", "employment", "workers rights",
+                   "wages", "collective bargaining", "workplace"]),
+    ("حریم خصوصی و داده", ["privacy law", "data protection", "information privacy",
+                           "confidentiality", "gdpr", "surveillance", "personal data"]),
+    ("حقوق خانواده", ["family law", "marriage", "divorce", "child custody",
+                       "parental responsibility", "adoption"]),
 ]
 
-def map_topics(concepts):
-    """Map harvested OpenAlex concepts onto the 6 curated Persian topics."""
-    blob = " ".join(str(c).lower() for c in concepts)
-    hits = []
-    for name, kws in TOPIC_MAP:
-        if any(k in blob for k in kws):
-            hits.append(name)
-    return hits[:3]
+NEW_TOPIC_KEYWORDS = [
+    ("Cryptocurrency", ["cryptocurrency", "bitcoin", "blockchain", "digital currency"]),
+    ("Property Rights", ["property rights", "ownership", "land use", "real estate",
+                          "eminent domain"]),
+    ("Criminal Law", ["criminal law", "crime", "penal code", "offence", "sentencing"]),
+]
 
+
+def _norm(s):
+    return str(s).lower().strip()
+
+
+def map_topics(concepts):
+    """Map OpenAlex concepts onto topic buckets; returns (mapped, auto_added)."""
+    blob = " ".join(_norm(c) for c in concepts)
+    hits = [n for n, kws in TOPIC_MAP if any(k in blob for k in kws)]
+    added = [n for n, kws in NEW_TOPIC_KEYWORDS if any(k in blob for k in kws)]
+    return sorted(set(hits)), sorted(set(added))
+
+
+def load_topic_registry():
+    """Persisted list of topics: the built-ins plus any auto-added ones."""
+    path = os.path.join(DATA_DIR, "topics.json")
+    builtin = [n for n, _ in TOPIC_MAP] + [n for n, _ in NEW_TOPIC_KEYWORDS]
+    if os.path.exists(path):
+        try:
+            saved = json.load(open(path, encoding="utf-8"))
+            merged = list(builtin)
+            for t in saved.get("auto", []):
+                if t not in merged:
+                    merged.append(t)
+            return merged
+        except Exception:
+            pass
+    return builtin
+
+
+def save_topic_registry(auto_only):
+    try:
+        json.dump({"auto": sorted(set(auto_only))},
+                  open(os.path.join(DATA_DIR, "topics.json"), "w", encoding="utf-8"),
+                  ensure_ascii=False)
+    except Exception as e:
+        print(f"  [warn] topics registry save failed: {e}", file=sys.stderr, flush=True)
+
+
+def apply_mapping_to_all(papers):
+    """Re-map existing papers' topics; returns (new_auto_topics)."""
+    discovered = set()
+    for p in papers:
+        raw = p.get("topics") or []
+        blob = " ".join(_norm(t) for t in raw + [p.get("title") or "", p.get("abstract") or ""])
+        hits, added = map_topics([*raw])
+        if not hits:  # fall back to scanning title+abstract words so nothing is lost
+            hits, added2 = map_topics(raw + re.findall(r"[a-zÀ-ſ]+", _norm(p.get("title") or "") + " " + _norm(p.get("abstract") or ""))[:80])
+            added = sorted(set(added + added2))
+        known = [t for t in hits if t in load_topic_registry()]
+        p["topics"] = list(dict.fromkeys(known + [a for a in added])) or raw
+        discovered.update(added)
+    return papers, discovered
 
 
 def openalex_record(r):
@@ -118,7 +182,7 @@ def openalex_record(r):
     if not abs_txt:
         abs_txt = re.sub(r"\s+", " ", raw_abs.strip())[:600] if isinstance(raw_abs, str) else ""
     oid = r["id"] if isinstance(r.get("id"), str) else str(r.get("id", ""))
-    mapped_topics = map_topics(concepts)
+    mapped, auto_added = map_topics(concepts)
     return {
         "id": f"openalex:{doi}" if doi else f"openalex:{slug(r['title'])}",
         "title": unescape(r["title"] or "")[:300],
@@ -134,11 +198,10 @@ def openalex_record(r):
         "venue": venue, "deps": [], "abstract": abs_txt,
         "refs": [], "lean": "", "leanNote": "",
         "repos": [], "type": "Paper", "citationCount": r.get("cited_by_count") or 0,
-        "topics": mapped_topics or concepts[:2], "candidates": [],
+        "topics": mapped or concepts[:2], "candidates": [],
     }
 
 
-# ---------------- RSS / Atom feeds (SSRN and any legal feed) ----------------
 def rss_record(title, link_url, date_str, author, desc):
     year = 0
     d = re.search(r"\d{4}", date_str or "")
@@ -165,48 +228,31 @@ def rss_record(title, link_url, date_str, author, desc):
 
 def fetch_rss_feeds(feeds):
     out = []
-    for url in feeds:
-        data = get(url)
-        if not data:
+    for feed in feeds:
+        try:
+            xml = get(feed)
+            if not xml:
+                continue
+        except Exception as e:
+            print(f"  [warn] rss {feed[:60]}: {e}", file=sys.stderr, flush=True)
             continue
         try:
-            root = ET.fromstring(data)
-        except Exception as e:
-            print(f"  [warn] rss parse {url[:60]}: {e}", file=sys.stderr, flush=True)
-            continue
-        # --- Atom entries ---
-        for entry in root.iter("{http://www.w3.org/2005/Atom}entry"):
-            title = (entry.findtext("a:title", namespaces=NS_ATOM) or "").strip()
-            if not title:
-                continue
-            link = ""
-            lnk = entry.find("a:link[@rel='alternate']", NS_ATOM)
-            if lnk is None:
-                lnk = entry.find("a:link", NS_ATOM)
-            if lnk is not None and (lnk.get("href") or ""):
-                link = lnk.get("href")
-            dt_txt = (entry.findtext("a:published", namespaces=NS_ATOM)
-                      or entry.findtext("a:updated", namespaces=NS_ATOM) or "")
-            abs_tag = (entry.find("a:summary", NS_ATOM)
-                       or entry.find("a:description", NS_ATOM))
-            abs_txt = unescape(abs_tag.text) if abs_tag is not None else ""
-            auth = (entry.findtext("a:author/a:name", namespaces=NS_ATOM) or "")[:200]
-            out.append(rss_record(title, link, dt_txt, auth.strip(), abs_txt))
-        # --- RSS 2.0 items ---
+            root = ET.fromstring(xml)
+        except ET.ParseError:
+            ns = "http://purl.org/atom/syndication#"
+            root = ET.fromstring(xml)
         for item in root.iter("item"):
             title = (item.findtext("title") or "").strip()
-            if not title:
-                continue
             link = (item.findtext("link") or "").strip()
             pub = (item.findtext("pubDate") or "").strip()
             desc = (item.findtext("description") or "")
             auth = ((item.findtext("dc:creator") or item.findtext("creator") or ""))[:200]
-            out.append(rss_record(title, link, pub, auth.strip(), desc))
+            if title:
+                out.append(rss_record(title, link, pub, auth.strip(), desc))
         time.sleep(RATE_DELAY)
     return out
 
 
-# ---------------- config (loaded from data/config.json) ---------------------
 def load_config():
     path = os.path.join(DATA_DIR, "config.json")
     default = {
@@ -216,7 +262,7 @@ def load_config():
             "labor law", "international commercial arbitration",
             "family law", "property rights law",
         ],
-        "rss_feeds": [],   # e.g. SSRN abstract feeds or any legal RSS/Atom
+        "rss_feeds": [],
     }
     if os.path.exists(path):
         try:
@@ -340,6 +386,20 @@ def main():
             prev_status = old.get("status", {}) or {}
         except Exception as e:
             print(f"  [warn] legal_catalog.json unreadable: {e}", file=sys.stderr, flush=True)
+    # map every paper onto curated Persian topic buckets; auto-add new topics
+    papers, discovered_new = apply_mapping_to_all(papers)
+    if existing:
+        _, discovered_old = apply_mapping_to_all(existing)
+        known_builtin = [n for n, _ in TOPIC_MAP] + [n for n, _ in NEW_TOPIC_KEYWORDS]
+        all_names = {t for topics in (discovered_new | discovered_old) for t in topics}
+        extra = sorted({t for t in all_names
+                         if len(t) > 2 and (any(ord(c) > 127 for c in t) or len(t.split()) >= 2)})
+    else:
+        extra = []
+    save_topic_registry(extra)
+    if extra:
+        print(f"  [info] auto-added {len(extra)} new topic(s): {', '.join(extra[:6])}")
+
     fresh = len(papers)
     merged = merge(existing, papers)
     if not fresh and existing:
