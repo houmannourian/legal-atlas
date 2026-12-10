@@ -2,131 +2,6 @@
  "schema": 3,
  "papers": [
   {
-   "id": "legal:p-08",
-   "title": "حقوق مالکیت فکری در عصر هوش مصنوعی: چالش‌های انحصار و نوآوری",
-   "year": 2026,
-   "date": "2026-01-10",
-   "authors": [
-    "نویسنده نمونه"
-   ],
-   "ids": {},
-   "sources": [
-    "داده نمونهٔ کاتالوگ — با آثار واقعی جایگزین شود"
-   ],
-   "links": {
-    "paper": "https://example.org/legal/-08"
-   },
-   "review": "فهرست‌شدن اولیه؛ بررسی حقوقی و ادیتوریال انجام نشده است.",
-   "claims": [
-    {
-     "bound": "حقوق مالکیت فکری در عصر هوش مصنوعی",
-     "statement": "مهمهٔ اصلی پژوهش: تبیین چارچوب نظری و تحلیلی مسئله حقوقی مورد مطالعه.",
-     "model": "روش تحلیلی؛ تحلیل مواد قانونی و رویه قضایی",
-     "source": "https://example.org/legal/-08",
-     "status": "نمونهٔ داده — بررسی نشده"
-    }
-   ],
-   "venue": "فصلنامه مطالعات حقوقی",
-   "deps": [],
-   "abstract": "",
-   "refs": [],
-   "lean": "",
-   "leanNote": "",
-   "repos": [],
-   "type": "Paper",
-   "citationCount": 0,
-   "topics": [
-    "قراردادها"
-   ],
-   "candidates": []
-  },
-  {
-   "id": "legal:p-02",
-   "title": "نظریه مسئولیت مدنی مبتنی بر تقصیر: بازنگری انتقادی قواعد جبران خسارت",
-   "year": 2025,
-   "date": "2025-01-08",
-   "authors": [
-    "نویسنده نمونه"
-   ],
-   "ids": {},
-   "sources": [
-    "داده نمونهٔ کاتالوگ — با آثار واقعی جایگزین شود"
-   ],
-   "links": {
-    "paper": "https://example.org/legal/-02"
-   },
-   "review": "فهرست‌شدن اولیه؛ بررسی حقوقی و ادیتوریال انجام نشده است.",
-   "claims": [
-    {
-     "bound": "نظریه مسئولیت مدنی مبتنی بر تقصیر",
-     "statement": "مهمهٔ اصلی پژوهش: تبیین چارچوب نظری و تحلیلی مسئله حقوقی مورد مطالعه.",
-     "model": "روش تحلیلی؛ تحلیل مواد قانونی و رویه قضایی",
-     "source": "https://example.org/legal/-02",
-     "status": "نمونهٔ داده — بررسی نشده"
-    }
-   ],
-   "venue": "فصلنامه مطالعات حقوقی",
-   "deps": [],
-   "abstract": "",
-   "refs": [],
-   "lean": "",
-   "leanNote": "",
-   "repos": [],
-   "type": "Paper",
-   "citationCount": 0,
-   "topics": [
-    "قراردادها"
-   ],
-   "candidates": []
-  },
-  {
-   "id": "legal:p-01",
-   "title": "تحلیل حقوقی مفاهیم عدالت توزیعی در نظام قراردادهای مدنی",
-   "year": 2024,
-   "date": "2024-03-12",
-   "authors": [
-    "نویسنده نمونه"
-   ],
-   "ids": {},
-   "sources": [
-    "داده نمونهٔ کاتالوگ — با آثار واقعی جایگزین شود"
-   ],
-   "links": {
-    "paper": "https://example.org/legal/-01"
-   },
-   "review": "فهرست‌شدن اولیه؛ بررسی حقوقی و ادیتوریال انجام نشده است.",
-   "claims": [
-    {
-     "bound": "تحلیل حقوقی مفاهیم عدالت توزیعی در نظام قراردادهای مدنی",
-     "statement": "مهمهٔ اصلی پژوهش: تبیین چارچوب نظری و تحلیلی مسئله حقوقی مورد مطالعه.",
-     "model": "روش تحلیلی؛ تحلیل مواد قانونی و رویه قضایی",
-     "source": "https://example.org/legal/-01",
-     "status": "نمونهٔ داده — بررسی نشده"
-    }
-   ],
-   "venue": "فصلنامه مطالعات حقوقی",
-   "deps": [
-    {
-     "target": "legal:p-02",
-     "kind": "Conceptual background",
-     "label": "پیشینهٔ نظری مسئولیت مدنی",
-     "evidence": "مقدمه و فصل دوم؛ آثار پیشین در باب قواعد مسئولیت.",
-     "url": ""
-    }
-   ],
-   "abstract": "",
-   "refs": [],
-   "lean": "",
-   "leanNote": "",
-   "repos": [],
-   "type": "Paper",
-   "citationCount": 0,
-   "topics": [
-    "حقوق اساسی"
-   ],
-   "candidates": []
-  },
-  {
    "id": "openalex:https://doi.org/10.1093/he/9780198869917.001.0001",
    "title": "Intellectual Property Law",
    "year": 2022,
@@ -2556,7 +2431,7 @@
  "problems": {},
  "status": {
   "lastSuccessfulSource": "2026-12-10T21:46:59+00:00",
-  "note": "Harvested live (manual); 90 new records merged into 60 existing."
+  "note": "Cleaned 3 test/seed records; corpus now 57 live-harvested papers."
  },
  "config": {
   "openalex_queries": [
