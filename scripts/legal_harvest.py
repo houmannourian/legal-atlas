@@ -70,6 +70,33 @@ def _reconstruct_abstract(inv):
     return " ".join(w for _, w in pairs)[:600]
 
 
+# ---------------- curated Persian topics -> OpenAlex concept keywords ------
+TOPIC_MAP = [
+    ("حقوق اساسی", ["constitutional law", "constitution", "fundamental rights",
+                    "judicial review", "civil liberties", "human rights"]),
+    ("قراردادها", ["contract law", "contracts", "agreement", "obligation",
+                   "enforcement of contracts", "consumer contract"]),
+    ("مسئولیت مدنی", ["tort law", "tort", "negligence", "liability", "damage",
+                      "wrongful"], ),
+    ("تفسیر قانون", ["statutory interpretation", "legislation", "law-making",
+                     "legal interpretation", "regulation", "rule of law"]),
+    ("حقوق بین‌الملل", ["international law", "international legal", "treaty",
+                        "sovereignty", "diplomatic", "cross-border"]),
+    ("آراء قضایی", ["case law", "judgments", "jurisprudence", "litigation",
+                    "court decision", "judicial system", "precedent"]),
+]
+
+def map_topics(concepts):
+    """Map harvested OpenAlex concepts onto the 6 curated Persian topics."""
+    blob = " ".join(str(c).lower() for c in concepts)
+    hits = []
+    for name, kws in TOPIC_MAP:
+        if any(k in blob for k in kws):
+            hits.append(name)
+    return hits[:3]
+
+
+
 def openalex_record(r):
     doi = (r.get("doi") or "").strip().lower()
     year = r.get("publication_year") or 0
@@ -91,6 +118,7 @@ def openalex_record(r):
     if not abs_txt:
         abs_txt = re.sub(r"\s+", " ", raw_abs.strip())[:600] if isinstance(raw_abs, str) else ""
     oid = r["id"] if isinstance(r.get("id"), str) else str(r.get("id", ""))
+    mapped_topics = map_topics(concepts)
     return {
         "id": f"openalex:{doi}" if doi else f"openalex:{slug(r['title'])}",
         "title": unescape(r["title"] or "")[:300],
@@ -106,7 +134,7 @@ def openalex_record(r):
         "venue": venue, "deps": [], "abstract": abs_txt,
         "refs": [], "lean": "", "leanNote": "",
         "repos": [], "type": "Paper", "citationCount": r.get("cited_by_count") or 0,
-        "topics": concepts[:2], "candidates": [],
+        "topics": mapped_topics or concepts[:2], "candidates": [],
     }
 
 
