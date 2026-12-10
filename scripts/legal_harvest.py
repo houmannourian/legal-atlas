@@ -308,6 +308,14 @@ def fill_catalog_completeness(catalog_obj):
     for key, default in (("topics", []), ("edges", []), ("problems", {})):
         if not catalog_obj.get(key):
             catalog_obj[key] = seed.get(key) or default
+
+    # dropdown should list every topic actually present in the corpus
+    present = {t for p in catalog_obj["papers"] for t in (p.get("topics") or [])}
+    merged_topics = list(load_topic_registry())
+    for t in sorted(present):
+        if t not in merged_topics:
+            merged_topics.append(t)
+    catalog_obj["topics"] = merged_topics
     cfg = catalog_obj.get("config") or {}
     seed_cfg = (seed.get("config") or {}) if isinstance(seed, dict) else {}
     merged_cfg = {**seed_cfg, **{k: v for k, v in cfg.items() if v}}
