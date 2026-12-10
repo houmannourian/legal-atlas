@@ -43,10 +43,7 @@ def fetch_openalex(queries):
     out = []
     per_page = max(10, 40 // max(1, len(queries)))
     for q in queries:
-        params = {"search": q, "per_page": per_page,
-                  "select": "id,title,doi,authorships,publication_year,"
-                            "publication_date,abstract_inverted_index,primary_location,"
-                            "cited_by_count,concepts"}
+        params = {"search": q, "per_page": per_page}
         data = get("https://api.openalex.org/works", params)
         if not data:
             continue
@@ -58,6 +55,41 @@ def fetch_openalex(queries):
         out.extend(results)
         time.sleep(RATE_DELAY)
     return out
+
+
+FA_RE = re.compile(r"[؀-ۿ]")
+
+
+def has_persian(text):
+    return bool(FA_RE.search(text or ""))
+
+
+def lang_from_openalex(r):
+    """Pick best ISO language code from an OpenAlex work record."""
+    pl = (r.get("primary_language") or "")
+    if isinstance(pl, str) and re.fullmatch(r"[a-z]{2,7}(-[A-Z]{2})?", pl):
+        return pl.lower()
+    langs = r.get("languages") or {}
+    if isinstance(langs, dict) and langs:
+        best = max(langs.items(), key=lambda kv: (kv[1], len(kv[0])))
+        code = str(best[0]).lower()
+        return code.split("-")[0] if re.fullmatch(r"[a-z]{2}", code) else code
+    return ""
+
+
+def tag_language(p):
+    """Ensure every paper carries a language; backfill where missing."""
+    lang = (p.get("language") or "").strip().lower()
+    if lang and lang not in ("", "und"):
+        return p["language"]
+    blob = " ".join([p.get("title") or "", p.get("abstract") or "",
+                     *(a for a in p.get("authors") or [])])
+    if has_persian(blob):
+        return "fa"
+    srcs = " ".join(p.get("sources") or [])
+    if "OpenAlex" in srcs:
+        return "en"          # English-harvested corpus default; UI allows override
+    return "und"
 
 
 def _reconstruct_abstract(inv):
@@ -198,6 +230,7 @@ def openalex_record(r):
         "venue": venue, "deps": [], "abstract": abs_txt,
         "refs": [], "lean": "", "leanNote": "",
         "repos": [], "type": "Paper", "citationCount": r.get("cited_by_count") or 0,
+        "language": lang_from_openalex(r),
         "topics": mapped or concepts[:2], "candidates": [],
     }
 
@@ -222,6 +255,7 @@ def rss_record(title, link_url, date_str, author, desc):
         "venue": "", "deps": [], "abstract": abs_txt,
         "refs": [], "lean": "", "leanNote": "",
         "repos": [], "type": "Paper", "citationCount": None,
+        "language": "fa" if has_persian(title + (desc or "")) else "",
         "topics": ["Law / legal research"], "candidates": [],
     }
 
@@ -309,6 +343,8 @@ def fill_catalog_completeness(catalog_obj):
         if not catalog_obj.get(key):
             catalog_obj[key] = seed.get(key) or default
 
+    for paper in catalog_obj["papers"]:
+        paper["language"] = tag_language(paper)
     # dropdown should list every topic actually present in the corpus
     present = {t for p in catalog_obj["papers"] for t in (p.get("topics") or [])}
     merged_topics = list(load_topic_registry())
@@ -408,6 +444,8 @@ def main():
     if extra:
         print(f"  [info] auto-added {len(extra)} new topic(s): {', '.join(extra[:6])}")
 
+    for paper in [*papers, *existing]:
+        paper["language"] = tag_language(paper)
     fresh = len(papers)
     merged = merge(existing, papers)
     if not fresh and existing:
