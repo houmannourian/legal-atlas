@@ -2555,8 +2555,8 @@
  "edges": [],
  "problems": {},
  "status": {
-  "lastSuccessfulSource": "2026-12-10T21:23:39+00:00",
-  "note": "Harvested live (daily); 90 new records merged into 8 existing."
+  "lastSuccessfulSource": "2026-12-10T21:46:59+00:00",
+  "note": "Harvested live (manual); 90 new records merged into 60 existing."
  },
  "config": {
   "openalex_queries": [
