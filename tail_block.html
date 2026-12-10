@@ -1,0 +1,64 @@
+<script>
+// ===== Settings page (SPA view registered in render() dispatch map) =====
+function settingsPage(){
+  return head('تنظیمات برنامه','تنظیمات کلی پروژه. فعلاً زیربخش «مدیریت منابع جمع‌آوری» فعال است؛ در آینده زیربخش‌های دیگری به این صفحه اضافه می‌شوند.','')
+  + '<section class="panel"><div class="panel-title"><h2>🔧 مدیریت منابع جمع‌آوری</h2><button type="button" id="btnAddSource" class="primary">افزودن منبع جدید</button></div>'
+  + '<div id="settingsSourceFormPanel" style="display:none;border:1px dashed var(--line);border-radius:10px;padding:14px;margin-bottom:12px">'
+  + '<label>نام / برچسب منبع<input id="sourceName" type="text" placeholder="مثلاً: مجله حقوقی ایرانی"></label>'
+  + '<div style="margin-top:8px"><label>نوع منبع<select id="sourceType"><option value="rss">فید RSS/Atom</option><option value="openalex_query">جستجوی OpenAlex</option><option value="api">API با کلید (آینده)</option></select></label></div>'
+  + '<div id="grp_url" style="margin-top:8px"><label>آدرس URL<input id="sourceUrl" type="url" placeholder="https://…"></label></div>'
+  + '<div id="grp_apikey" style="margin-top:8px"><label>کلید API (اختیاری)<input id="sourceApiKey" type="text"></label><div style="margin-top:6px"><label>رمز عبور (اختیاری)<input id="sourcePassword" type="password"></label></div></div>'
+  + '<button type="button" id="btnSaveSource" class="primary spaced">ذخیره</button></div>'
+  + '<h3 class="muted" style="font-size:12px;margin-bottom:6px">منابع ذخیره‌شده (پیش‌نویس مرورگر)</h3><div id="settingsSourceList"></div></section>'
+  + '<section class="panel spaced"><div class="panel-title"><h2>اعمال روی harvest</h2><small>JSON آماده را کپی یا دانلود کنید و به فایل settings.json مخزن اضافه کنید</small></div>'
+  + '<div class="page-actions"><button type="button" id="btnCopyExport">📋 Copy JSON</button><button type="button" id="btnDownloadExport">⬇️ Download settings.json</button></div><p class="spaced small muted">سپس فایل را در ریشه مخزن commit کنید؛ harvest بعدی (ساعت ۶:۱۷ UTC یا Run workflow) منابع جدید را واقعاً جمع می‌کند.</p></section>'}
+
+function initSettingsPage(){
+  if(route !== 'settings') return;
+  const panel=$('#settingsSourceFormPanel'), addBtn=$('#btnAddSource');
+  if(!panel || !addBtn) return;
+  const sync=()=>{const t=(($('#sourceType')||{}).value)||'rss';
+    const g1=$('#grp_url'),g2=$('#grp_apikey');
+    if(g1)g1.style.display=t==='openalex_query'?'none':'block';
+    if(g2)g2.style.display=(t==='api'||t==='openalex_query')?'none':'block'};
+  addBtn.addEventListener('click',()=>{panel.style.display='block';const n=$('#sourceName');if(n)n.focus()});
+  const tSel=$('#sourceType'); if(tSel) tSel.addEventListener('change',sync); sync();
+  $('#btnSaveSource').addEventListener('click',e=>{e.preventDefault();
+    const g=id=>(($('#'+id)||{}).value||'').trim();
+    const name=g('sourceName'),type=$('#sourceType').value||'rss',url=g('sourceUrl');
+    if(!name){toast('نام منبع الزامی است.');return}
+    if(type==='rss' && url && !/^https?:\/\//i.test(url)){toast('آدرس باید با http:// یا https:// شروع شود.');return}
+    getDraft().push({id:'s'+Date.now()+Math.random().toString(36).slice(2,6),name,type,url,api_key:g('sourceApiKey'),password:g('sourcePassword')});
+    saveDraft(getDraft());renderSourceList();resetForm();panel.style.display='none';toast('✅ منبع ذخیره شد.');});
+  const copy=$('#btnCopyExport'),dl=$('#btnDownloadExport');
+  if(copy)copy.addEventListener('click',()=>{const t=buildSettingsJson();if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(()=>toast('JSON کپی شد.')).catch(()=>fallbackCopy(t))}else fallbackCopy(t)});
+  if(dl)dl.addEventListener('click',()=>download('settings.json',buildSettingsJson(),'application/json'));
+  renderSourceList();
+}
+
+function renderSourceList(){const el=$('#settingsSourceList');if(!el)return;el.innerHTML='';
+  const list=getDraft();
+  if(!list.length){el.innerHTML='<div class="empty">هنوز هیچ منبعی اضافه نشده است.</div>';return}
+  for(const s of list){
+    const row=document.createElement('div');row.style.cssText='border-bottom:1px solid var(--line);padding:10px 0;display:flex;gap:8px;align-items:center';
+    const meta=s.type==='rss'?'فید RSS/Atom':(s.type==='openalex_query'?'جستجوی OpenAlex':'API');
+    row.innerHTML='<div style="flex:1;min-width:0"><b>'+esc(s.name)+'</b><br><small class="muted">'+meta+(s.url?' — '+esc(String(s.url).slice(0,50)):'')+'</small></div><button type="button" class="chip" data-del="'+s.id+'">حذف</button>';
+    el.appendChild(row);
+  }
+  el.querySelectorAll('button[data-del]').forEach(b=>b.addEventListener('click',()=>{saveDraft(getDraft().filter(x=>String(x.id)!==b.dataset.del));renderSourceList();toast('منبع حذف شد.')}));
+}
+
+function resetForm(){['sourceName','sourceUrl','sourceApiUrl','sourceApiKey','sourcePassword'].forEach(id=>{const el=document.getElementById(id);if(el)el.value=''});
+  const p=$('#settingsSourceFormPanel');if(p)p.style.display='none';}
+
+function getDraft(){try{return JSON.parse(localStorage.getItem('legal_sources_draft_v2')||'[]')}catch(e){return []}}
+function saveDraft(s){localStorage.setItem('legal_sources_draft_v2',JSON.stringify(s))}
+
+function buildSettingsJson(){const src=getDraft();
+  const rss=src.filter(s=>s.type==='rss'&&s.url).map(s=>{const o={url:s.url,name:s.name};if(s.api_key)o.api_key=s.api_key;if(s.password)o.password=s.password;return o});
+  const queries=src.filter(s=>s.type==='openalex_query').map(s=>s.name);
+  return JSON.stringify({_comment:'مدیریت منابع برای harvest — از فرم تنظیمات وب ساخته شده.',openalex_queries_extra:queries,rss_feeds:rss},null,1)}
+
+function fallbackCopy(txt){const t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();toast('JSON کپی شد.')}
+</script>
+</body></html>
