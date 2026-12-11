@@ -305,6 +305,49 @@
    "language": "en"
   },
   {
+   "id": "openalex:https://doi.org/10.4324/9780415249126-l139-1",
+   "title": "Legal ethics",
+   "year": 2018,
+   "date": "2018-09-11",
+   "authors": [
+    "Richard Tur"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W4249251996"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W4249251996"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Legal ethics can be considered from at least three related viewpoints. First, as ‘professional ethics’, it is a corpus of rules, principles and standards, often embodied in a written code and disseminated, applied and enforced by appropriate governing bodies as a guide to the professional conduct of lawyers. Legal professions set up specific institutions and officers to monitor and assist practitioners and to accumulate experience and expertise in applying detailed provisions in morally complex situations. For some commentators this is primarily regulation or administration and not ethics at a",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W4249251996",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Routledge eBooks",
+   "deps": [],
+   "abstract": "Legal ethics can be considered from at least three related viewpoints. First, as ‘professional ethics’, it is a corpus of rules, principles and standards, often embodied in a written code and disseminated, applied and enforced by appropriate governing bodies as a guide to the professional conduct of lawyers. Legal professions set up specific institutions and officers to monitor and assist practitioners and to accumulate experience and expertise in applying detailed provisions in morally complex situations. For some commentators this is primarily regulation or administration and not ethics at a",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 0,
+   "language": "en",
+   "topics": [
+    "Legal ethics",
+    "Meta-ethics"
+   ],
+   "candidates": []
+  },
+  {
    "id": "openalex:https://doi.org/10.1093/he/9780198806356.001.0001",
    "title": "Contract Law",
    "year": 2018,
@@ -392,6 +435,51 @@
    ],
    "candidates": [],
    "language": "en"
+  },
+  {
+   "id": "openalex:https://doi.org/10.1016/j.iimb.2017.12.003",
+   "title": "Innovation and intellectual property rights law—an overview of the Indian law",
+   "year": 2017,
+   "date": "2017-12-14",
+   "authors": [
+    "S. Ravindra Bhat"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2772226108"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2772226108"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "The present article provides an overview of the various laws dealing with innovation and intellectual property rights in India. In India, the many facets of intellectual property rights are dealt with in particular legislations enacted by the Parliament. These legislations operate within the overarching guarantee of the right to property provided by the Indian Constitution. While providing brief insights into the law of patents, copyrights, trademarks, designs, and remedies for violation of these rights, the article also covers questions relating to the inter-section of these rights in practic",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2772226108",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "IIMB Management Review",
+   "deps": [],
+   "abstract": "The present article provides an overview of the various laws dealing with innovation and intellectual property rights in India. In India, the many facets of intellectual property rights are dealt with in particular legislations enacted by the Parliament. These legislations operate within the overarching guarantee of the right to property provided by the Indian Constitution. While providing brief insights into the law of patents, copyrights, trademarks, designs, and remedies for violation of these rights, the article also covers questions relating to the inter-section of these rights in practic",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 24,
+   "language": "en",
+   "topics": [
+    "تفسیر قانون",
+    "حقوق اساسی",
+    "ملکیت فکری",
+    "Property Rights"
+   ],
+   "candidates": []
   },
   {
    "id": "openalex:https://doi.org/10.1093/he/9780198788928.001.0001",
@@ -1339,6 +1427,48 @@
    "language": "en"
   },
   {
+   "id": "openalex:https://doi.org/10.1515/ldr-2013-0004",
+   "title": "Property Rights, Law, and Economic Development",
+   "year": 2013,
+   "date": "2013-01-19",
+   "authors": [
+    "Guangdong Xu"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W1993634284"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W1993634284"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "This article explores the relationship between property rights and economic performance. Property rights, or more precisely, formal, individualized property rights, have long been regarded as the fundamental precondition for sustainable economic growth. However, the available empirical evidence shows that formal private ownership fails to bring about desirable economic outcomes in most developing countries despite the advantages claimed by numerous economists and lawyers. This puzzle can be addressed by taking into consideration such factors as the functioning of related markets, the influence",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W1993634284",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "The Law and Development Review",
+   "deps": [],
+   "abstract": "This article explores the relationship between property rights and economic performance. Property rights, or more precisely, formal, individualized property rights, have long been regarded as the fundamental precondition for sustainable economic growth. However, the available empirical evidence shows that formal private ownership fails to bring about desirable economic outcomes in most developing countries despite the advantages claimed by numerous economists and lawyers. This puzzle can be addressed by taking into consideration such factors as the functioning of related markets, the influence",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 10,
+   "language": "en",
+   "topics": [
+    "Property Rights"
+   ],
+   "candidates": []
+  },
+  {
    "id": "openalex:https://doi.org/10.1163/9789004232853",
    "title": "Theologians and Contract Law",
    "year": 2013,
@@ -1811,6 +1941,92 @@
    ],
    "candidates": [],
    "language": "en"
+  },
+  {
+   "id": "openalex:ede9603ac26b",
+   "title": "The Law of ownership – the new property rights law",
+   "year": 2011,
+   "date": "2011-01-01",
+   "authors": [
+    "Patricia Blazey"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W2801967113"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W2801967113"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "Abstract not available",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W2801967113",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "",
+   "deps": [],
+   "abstract": "",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 0,
+   "language": "en",
+   "topics": [
+    "Property Rights"
+   ],
+   "candidates": []
+  },
+  {
+   "id": "openalex:https://doi.org/10.1017/cbo9780511997365",
+   "title": "International Commercial Arbitration: An Asia-Pacific Perspective",
+   "year": 2010,
+   "date": "2010-12-17",
+   "authors": [
+    "Simon Greenberg",
+    "Christopher Kee",
+    "J. Romesh Weeramantry"
+   ],
+   "ids": {
+    "openalex": "https://openalex.org/W4251562348"
+   },
+   "sources": [
+    "OpenAlex works API (live)"
+   ],
+   "links": {
+    "paper": "https://openalex.org/W4251562348"
+   },
+   "review": "Harvested live from OpenAlex metadata",
+   "claims": [
+    {
+     "bound": "",
+     "statement": "There has been an exponential rise in the use of ICA for resolving international business disputes, yet international arbitration is a scarcely regulated, specialty industry. International Commercial Arbitration: An Asia Pacific Perspective is the first book to explain ICA topic by topic with an Asia Pacific focus. Written for students and practising lawyers alike, this authoritative book covers the principles of ICA thoroughly and comparatively. For each issue it utilises academic writings from Asia, Europe and elsewhere, and draws on examples of legislation, arbitration procedural rules and ",
+     "model": "OpenAlex record",
+     "source": "https://openalex.org/W4251562348",
+     "status": "Metadata only; not peer-verified here"
+    }
+   ],
+   "venue": "Cambridge University Press eBooks",
+   "deps": [],
+   "abstract": "There has been an exponential rise in the use of ICA for resolving international business disputes, yet international arbitration is a scarcely regulated, specialty industry. International Commercial Arbitration: An Asia Pacific Perspective is the first book to explain ICA topic by topic with an Asia Pacific focus. Written for students and practising lawyers alike, this authoritative book covers the principles of ICA thoroughly and comparatively. For each issue it utilises academic writings from Asia, Europe and elsewhere, and draws on examples of legislation, arbitration procedural rules and ",
+   "refs": [],
+   "lean": "",
+   "leanNote": "",
+   "repos": [],
+   "type": "Paper",
+   "citationCount": 237,
+   "language": "en",
+   "topics": [
+    "آراء قضایی"
+   ],
+   "candidates": []
   },
   {
    "id": "openalex:https://doi.org/10.3386/w16484",
@@ -2334,265 +2550,53 @@
    "language": "en"
   },
   {
-   "id": "openalex:https://doi.org/10.1093/acprof:oso/9780199535422.001.0001",
-   "title": "Family Law and Personal Life",
-   "year": 2007,
-   "date": "2007-12-20",
+   "id": "openalex:https://doi.org/10.1017/cbo9780511819216",
+   "title": "The Principles and Practice of International Commercial Arbitration",
+   "year": 2008,
+   "date": "2008-03-17",
    "authors": [
-    "John Eekelaar"
+    "Margaret L. Moses"
    ],
    "ids": {
-    "openalex": "https://openalex.org/W1592990294"
+    "openalex": "https://openalex.org/W1558475509"
    },
    "sources": [
     "OpenAlex works API (live)"
    ],
    "links": {
-    "paper": "https://openalex.org/W1592990294"
+    "paper": "https://openalex.org/W1558475509"
    },
    "review": "Harvested live from OpenAlex metadata",
    "claims": [
     {
      "bound": "",
-     "statement": "The book sees the governance of personal relationships as the exercise of power, from the traditional assumptions of patriarchy and the control one generation seeks to exercise over its successor, to the ideology of welfarism, where state institutions protect the interests of the vulnerable in accordance with its own perceptions of their interests. It argues that perceptions of rights are a significant counterpoise to such exercises of power. Against that background, it explores the interrelationship between the regulation by law of people's personal lives and the values of friendship, truth, ",
+     "statement": "This title provides the reader with immediate access to understanding the world of international arbitration. Arbitration has become the dispute resolution method of choice in international transactions. This book explains how and why arbitration works. It provides the legal and regulatory framework for international arbitration, as well as practical strategies to follow and pitfalls to avoid. It is short and readable, but comprehensive in its coverage of the basic requirements, including changes in arbitration laws, rules, and guidelines. In the book, the author includes insights from numerou",
      "model": "OpenAlex record",
-     "source": "https://openalex.org/W1592990294",
-     "status": "Metadata only; not peer-verified here"
-    }
-   ],
-   "venue": "Oxford University Press eBooks",
-   "deps": [],
-   "abstract": "The book sees the governance of personal relationships as the exercise of power, from the traditional assumptions of patriarchy and the control one generation seeks to exercise over its successor, to the ideology of welfarism, where state institutions protect the interests of the vulnerable in accordance with its own perceptions of their interests. It argues that perceptions of rights are a significant counterpoise to such exercises of power. Against that background, it explores the interrelationship between the regulation by law of people's personal lives and the values of friendship, truth, ",
-   "refs": [],
-   "lean": "",
-   "leanNote": "",
-   "repos": [],
-   "type": "Paper",
-   "citationCount": 129,
-   "topics": [
-    "حقوق خانواده"
-   ],
-   "candidates": [],
-   "language": "en"
-  },
-  {
-   "id": "openalex:https://doi.org/10.1017/cbo9780511487484",
-   "title": "Legal Ethics and Human Dignity",
-   "year": 2007,
-   "date": "2007-09-13",
-   "authors": [
-    "David Luban"
-   ],
-   "ids": {
-    "openalex": "https://openalex.org/W615815969"
-   },
-   "sources": [
-    "OpenAlex works API (live)"
-   ],
-   "links": {
-    "paper": "https://openalex.org/W615815969"
-   },
-   "review": "Harvested live from OpenAlex metadata",
-   "claims": [
-    {
-     "bound": "",
-     "statement": "David Luban is one of the world's leading scholars of legal ethics. In this collection of his most significant papers he ranges over such topics as the moral psychology of organisational evil, the strengths and weaknesses of the adversary system, and jurisprudence from the lawyer's point of view. His discussion combines philosophical argument, legal analysis and many cases drawn from actual law practice, and he defends a theory of legal ethics that focuses on lawyers' role in enhancing human dignity and human rights. In addition to an analytical introduction, the volume includes two major prev",
-     "model": "OpenAlex record",
-     "source": "https://openalex.org/W615815969",
+     "source": "https://openalex.org/W1558475509",
      "status": "Metadata only; not peer-verified here"
     }
    ],
    "venue": "Cambridge University Press eBooks",
    "deps": [],
-   "abstract": "David Luban is one of the world's leading scholars of legal ethics. In this collection of his most significant papers he ranges over such topics as the moral psychology of organisational evil, the strengths and weaknesses of the adversary system, and jurisprudence from the lawyer's point of view. His discussion combines philosophical argument, legal analysis and many cases drawn from actual law practice, and he defends a theory of legal ethics that focuses on lawyers' role in enhancing human dignity and human rights. In addition to an analytical introduction, the volume includes two major prev",
+   "abstract": "This title provides the reader with immediate access to understanding the world of international arbitration. Arbitration has become the dispute resolution method of choice in international transactions. This book explains how and why arbitration works. It provides the legal and regulatory framework for international arbitration, as well as practical strategies to follow and pitfalls to avoid. It is short and readable, but comprehensive in its coverage of the basic requirements, including changes in arbitration laws, rules, and guidelines. In the book, the author includes insights from numerou",
    "refs": [],
    "lean": "",
    "leanNote": "",
    "repos": [],
    "type": "Paper",
-   "citationCount": 150,
+   "citationCount": 365,
+   "language": "en",
    "topics": [
     "آراء قضایی"
    ],
-   "candidates": [],
-   "language": "en"
-  },
-  {
-   "id": "openalex:d2cc553c7017",
-   "title": "Tort Law and Moral Luck",
-   "year": 2007,
-   "date": "2007-01-01",
-   "authors": [
-    "John C. P. Goldberg",
-    "Benjamin C. Zipursky"
-   ],
-   "ids": {
-    "openalex": "https://openalex.org/W2132426198"
-   },
-   "sources": [
-    "OpenAlex works API (live)"
-   ],
-   "links": {
-    "paper": "https://openalex.org/W2132426198"
-   },
-   "review": "Harvested live from OpenAlex metadata",
-   "claims": [
-    {
-     "bound": "",
-     "statement": "On its face, tort law is a law of wrongs. The word \"tort\" means wrong.'Before tort was identified as a legal category in its own right, torts were known as \"private wrongs.\" 2 Judicial opinions in modern tort cases speak of defendants who owe duties to refrain from wrongful conduct. Courts seek to determine whether those duties have t Associate Dean for Research and Professor, Vanderbilt Law School.",
-     "model": "OpenAlex record",
-     "source": "https://openalex.org/W2132426198",
-     "status": "Metadata only; not peer-verified here"
-    }
-   ],
-   "venue": "Cornell law review/The Cornell law quarterly",
-   "deps": [],
-   "abstract": "On its face, tort law is a law of wrongs. The word \"tort\" means wrong.'Before tort was identified as a legal category in its own right, torts were known as \"private wrongs.\" 2 Judicial opinions in modern tort cases speak of defendants who owe duties to refrain from wrongful conduct. Courts seek to determine whether those duties have t Associate Dean for Research and Professor, Vanderbilt Law School.",
-   "refs": [],
-   "lean": "",
-   "leanNote": "",
-   "repos": [],
-   "type": "Paper",
-   "citationCount": 98,
-   "topics": [
-    "مسئولیت مدنی"
-   ],
-   "candidates": [],
-   "language": "en"
-  },
-  {
-   "id": "openalex:https://doi.org/10.1093/icon/mol041",
-   "title": "The politics of constitutional review in France and Europe",
-   "year": 2007,
-   "date": "2007-01-01",
-   "authors": [
-    "Alec Stone Sweet"
-   ],
-   "ids": {
-    "openalex": "https://openalex.org/W2120823516"
-   },
-   "sources": [
-    "OpenAlex works API (live)"
-   ],
-   "links": {
-    "paper": "https://openalex.org/W2120823516"
-   },
-   "review": "Harvested live from OpenAlex metadata",
-   "claims": [
-    {
-     "bound": "",
-     "statement": "To the question “Is constitutional review by a Constitutional Court law or politics?” this article responds with a survey of various notions of the “political,” providing illustrations drawn from France and Europe and assessing Louis Favoreu's role in French debates on the legitimacy of review. The article elaborates a basic model of constitutional politics, defined as lawmaking processes—legislative, administrative, judicial—that are mediated by constitutional norms and jurisprudence. Such politics register the extent to which constitutional courts have accrued agency in the world of governme",
-     "model": "OpenAlex record",
-     "source": "https://openalex.org/W2120823516",
-     "status": "Metadata only; not peer-verified here"
-    }
-   ],
-   "venue": "International Journal of Constitutional Law",
-   "deps": [],
-   "abstract": "To the question “Is constitutional review by a Constitutional Court law or politics?” this article responds with a survey of various notions of the “political,” providing illustrations drawn from France and Europe and assessing Louis Favoreu's role in French debates on the legitimacy of review. The article elaborates a basic model of constitutional politics, defined as lawmaking processes—legislative, administrative, judicial—that are mediated by constitutional norms and jurisprudence. Such politics register the extent to which constitutional courts have accrued agency in the world of governme",
-   "refs": [],
-   "lean": "",
-   "leanNote": "",
-   "repos": [],
-   "type": "Paper",
-   "citationCount": 127,
-   "topics": [
-    "آراء قضایی",
-    "حقوق اساسی"
-   ],
-   "candidates": [],
-   "language": "en"
-  },
-  {
-   "id": "openalex:https://doi.org/10.1093/he/9780199290376.001.0001",
-   "title": "An Introduction to Tort Law",
-   "year": 2006,
-   "date": "2006-01-01",
-   "authors": [
-    "Tony Weir"
-   ],
-   "ids": {
-    "openalex": "https://openalex.org/W3140078235"
-   },
-   "sources": [
-    "OpenAlex works API (live)"
-   ],
-   "links": {
-    "paper": "https://openalex.org/W3140078235"
-   },
-   "review": "Harvested live from OpenAlex metadata",
-   "claims": [
-    {
-     "bound": "",
-     "statement": "Celebrated for their conceptual clarity, titles in the Clarendon Law Series offer concise, accessible overviews of major fields of law and legal thought. An Introduction to Tort Law offers an exposition to the rapidly developing law of tort in Britain. In its second edition, it provides an up-to-date overview of the current state of tort law now. Many of the areas subjected to analysis and discussion are highly topical, such as the invasion of the privacy of celebrities, and liability for medical mishaps and industrial diseases. On these and many other subjects of relevance in modern society, ",
-     "model": "OpenAlex record",
-     "source": "https://openalex.org/W3140078235",
-     "status": "Metadata only; not peer-verified here"
-    }
-   ],
-   "venue": "Oxford University Press eBooks",
-   "deps": [],
-   "abstract": "Celebrated for their conceptual clarity, titles in the Clarendon Law Series offer concise, accessible overviews of major fields of law and legal thought. An Introduction to Tort Law offers an exposition to the rapidly developing law of tort in Britain. In its second edition, it provides an up-to-date overview of the current state of tort law now. Many of the areas subjected to analysis and discussion are highly topical, such as the invasion of the privacy of celebrities, and liability for medical mishaps and industrial diseases. On these and many other subjects of relevance in modern society, ",
-   "refs": [],
-   "lean": "",
-   "leanNote": "",
-   "repos": [],
-   "type": "Paper",
-   "citationCount": 64,
-   "topics": [
-    "مسئولیت مدنی"
-   ],
-   "candidates": [],
-   "language": "en"
-  },
-  {
-   "id": "openalex:678374bb350a",
-   "title": "Transparency in International Commercial Arbitration",
-   "year": 2006,
-   "date": "2006-01-01",
-   "authors": [
-    "Catherine A. Rogers"
-   ],
-   "ids": {
-    "openalex": "https://openalex.org/W2158964255"
-   },
-   "sources": [
-    "OpenAlex works API (live)"
-   ],
-   "links": {
-    "paper": "https://openalex.org/W2158964255"
-   },
-   "review": "Harvested live from OpenAlex metadata",
-   "claims": [
-    {
-     "bound": "",
-     "statement": "Scholars have long been making the case for expanding transparency in the international commercial arbitration system, but recently these proposals have taken on a greater sense of urgency and an apparent willingness to forcibly impose transparency reforms on unwilling parties. These new transparency advocates exhort the general public's stakehold in many issues being arbitrated, which they contend necessitates transparency reforms, including compulsory publication of international commercial arbitration awards. In this symposium essay, I begin by developing a definition of transparency in the",
-     "model": "OpenAlex record",
-     "source": "https://openalex.org/W2158964255",
-     "status": "Metadata only; not peer-verified here"
-    }
-   ],
-   "venue": "Archivio istituzionale della Ricerca - Bocconi",
-   "deps": [],
-   "abstract": "Scholars have long been making the case for expanding transparency in the international commercial arbitration system, but recently these proposals have taken on a greater sense of urgency and an apparent willingness to forcibly impose transparency reforms on unwilling parties. These new transparency advocates exhort the general public's stakehold in many issues being arbitrated, which they contend necessitates transparency reforms, including compulsory publication of international commercial arbitration awards. In this symposium essay, I begin by developing a definition of transparency in the",
-   "refs": [],
-   "lean": "",
-   "leanNote": "",
-   "repos": [],
-   "type": "Paper",
-   "citationCount": 81,
-   "topics": [
-    "آراء قضایی"
-   ],
-   "candidates": [],
-   "language": "en"
+   "candidates": []
   }
  ],
  "edges": [],
  "problems": {},
  "status": {
-  "lastSuccessfulSource": "2026-12-10T22:18:46+00:00",
-  "note": "Harvested live (daily); 90 new records merged into 60 existing."
+  "lastSuccessfulSource": "2026-12-11T23:23:31+00:00",
+  "note": "Harvested live (scheduled); 90 new records merged into 60 existing."
  },
  "config": {
   "openalex_queries": [
@@ -2602,9 +2606,9 @@
    "legal ethics",
    "intellectual property law",
    "labor law",
-   "commercial arbitration",
-   "privacy law",
-   "family law"
+   "international commercial arbitration",
+   "family law",
+   "property rights law"
   ],
   "rss_feeds": []
  }
